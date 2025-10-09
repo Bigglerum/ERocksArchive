@@ -2,9 +2,42 @@
 
 ## Overview
 
-The e-Rocks Archive is a React-based web application for browsing and viewing a collection of 86 TVM Cornish mineral specimens. The application provides a gallery-style interface with search and filtering capabilities, detailed specimen views, and a professional design system inspired by specialized catalog and collection management applications.
+The e-Rocks Archive is a React-based web application for browsing and viewing a collection of 87 TVM Cornish mineral specimens. The application provides a comprehensive gallery-style interface with advanced search/filtering capabilities, detailed specimen views, favorites management, comparison tools, collection export, and specimen sharing features. The design system is inspired by specialized catalog and collection management applications with a professional, mineral-focused aesthetic.
 
 This is a proof-of-concept (POC) application that uses embedded static data rather than a dynamic database, making it lightweight and ideal for demonstration purposes. The architecture supports future expansion to a full database-driven system.
+
+## Core Features
+
+**Discovery & Browsing:**
+- Responsive grid layout (2-5 columns based on screen size)
+- Real-time search across titles, SKUs, localities, and minerals
+- Mineral filter dropdown with specimen counts
+- Advanced sorting (by title, SKU, locality, or primary mineral)
+- Ascending/descending sort direction with tie-breaking logic
+- Favorites/bookmarks filter toggle
+
+**Specimen Management:**
+- Favorites system with localStorage persistence
+- Heart icon toggles on cards and modals
+- Favorite count display in header
+- Comparison mode for side-by-side viewing (up to 4 specimens)
+- Numbered selection badges in comparison mode
+
+**Export & Sharing:**
+- Collection export in JSON or PDF format
+- Exports respect current filters and sort order
+- PDF includes formatted specimen details with text wrapping and pagination
+- Share button with Web Share API and clipboard fallback
+- Deep linking support via URL query parameters (`?specimen=<nid>`)
+- Shareable URLs automatically open specimen modals
+
+**User Experience:**
+- Light/dark mode with theme toggle
+- Animated gradient borders on specimen cards
+- Modal detail views with full specimen information
+- Direct links to e-rocks.com for each specimen
+- Toast notifications for user feedback
+- Full keyboard support (Escape key, Enter, etc.)
 
 ## User Preferences
 
@@ -64,8 +97,9 @@ Preferred communication style: Simple, everyday language.
 
 **Current Implementation:**
 - Static JSON data embedded in TypeScript file
-- 86 specimen records with complete metadata
+- 87 specimen records with complete metadata
 - Type safety enforced through Zod schemas
+- localStorage for favorites/bookmarks persistence
 
 **Schema Design:**
 ```typescript
@@ -121,6 +155,34 @@ Specimen {
 - **Cons:** Dependency on third-party service
 - **Rationale:** Simplifies deployment without image processing infrastructure
 
+**Favorites System:**
+- **Problem:** Need to persist user's bookmarked specimens across sessions
+- **Solution:** localStorage with Set-based lookup for O(1) performance
+- **Pros:** No backend required, instant persistence, works offline
+- **Cons:** Limited to single browser/device, no cloud sync
+- **Rationale:** POC scope doesn't require multi-device sync
+
+**Comparison Feature:**
+- **Problem:** Allow side-by-side viewing of multiple specimens
+- **Solution:** Multi-select mode (max 4) with dedicated comparison modal
+- **Pros:** Clear UX pattern, responsive grid layout, maintains context
+- **Cons:** Limited to 4 specimens for optimal viewing
+- **Rationale:** 4-specimen limit ensures readable comparison on all devices
+
+**Collection Export:**
+- **Problem:** Users need to export filtered collections for offline use
+- **Solution:** Client-side PDF/JSON generation using jsPDF
+- **Pros:** No server processing, instant download, respects filters
+- **Cons:** Large exports may impact browser performance
+- **Rationale:** Client-side generation eliminates server complexity
+
+**Sharing System:**
+- **Problem:** Enable specimen sharing across platforms
+- **Solution:** Web Share API with clipboard fallback and deep linking
+- **Pros:** Native share on mobile, universal clipboard fallback, clean URLs
+- **Cons:** Requires URL parameter handling on page load
+- **Rationale:** Provides seamless sharing on all platforms with graceful degradation
+
 ### External Dependencies
 
 **Third-Party Services:**
@@ -142,6 +204,7 @@ Specimen {
 - **clsx + tailwind-merge:** Class name utilities
 - **date-fns:** Date formatting (minimal usage)
 - **nanoid:** Unique ID generation
+- **jsPDF:** PDF generation for collection exports
 
 **Database & ORM (Configured but Not Active):**
 - **Drizzle ORM:** PostgreSQL ORM ready for future migration
