@@ -155,6 +155,15 @@ export function SpecimenModal({ specimen, onClose, isFavorite, onToggleFavorite 
               </p>
             </div>
 
+            {specimen.description && (
+              <div>
+                <h3 className="text-sm mb-2 text-muted-foreground">Description</h3>
+                <p className="text-card-foreground leading-relaxed" data-testid="text-modal-description">
+                  {specimen.description.replace(/\r\n/g, ' ').replace(/&nbsp;/g, ' ').trim()}
+                </p>
+              </div>
+            )}
+
             <div>
               <h3 className="text-sm mb-2 flex items-center gap-2 text-muted-foreground">
                 <Gem size={16} />
