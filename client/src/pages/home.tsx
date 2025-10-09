@@ -1,4 +1,4 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import type { Specimen } from "@shared/schema";
 import { CORNISH_DATA } from "@/data/cornish-data";
 import { Header } from "@/components/header";
@@ -29,6 +29,20 @@ export default function Home() {
   const [selectedForComparison, setSelectedForComparison] = useState<Set<number>>(new Set());
   const [showComparison, setShowComparison] = useState(false);
   const { toggleFavorite, isFavorite, favoriteCount } = useFavorites();
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const specimenId = params.get('specimen');
+    
+    if (specimenId) {
+      const nid = parseInt(specimenId, 10);
+      const specimen = CORNISH_DATA.specimens.find(s => s.nid === nid);
+      if (specimen) {
+        setSelectedSpecimen(specimen);
+        window.history.replaceState({}, '', window.location.pathname);
+      }
+    }
+  }, []);
 
   const allMinerals = useMemo(() => {
     const minerals = new Set<string>();

@@ -1,8 +1,9 @@
-import { X, MapPin, Gem, ChevronRight, Heart } from "lucide-react";
+import { X, MapPin, Gem, ChevronRight, Heart, Share2 } from "lucide-react";
 import { useEffect } from "react";
 import type { Specimen } from "@shared/schema";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { useToast } from "@/hooks/use-toast";
 
 interface SpecimenModalProps {
   specimen: Specimen;
@@ -12,6 +13,8 @@ interface SpecimenModalProps {
 }
 
 export function SpecimenModal({ specimen, onClose, isFavorite, onToggleFavorite }: SpecimenModalProps) {
+  const { toast } = useToast();
+
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -26,6 +29,54 @@ export function SpecimenModal({ specimen, onClose, isFavorite, onToggleFavorite 
   const handleBackdropClick = (e: React.MouseEvent) => {
     if (e.target === e.currentTarget) {
       onClose();
+    }
+  };
+
+  const handleShare = async () => {
+    const shareUrl = `${window.location.origin}/?specimen=${specimen.nid}`;
+    const shareData = {
+      title: specimen.title,
+      text: `Check out this mineral specimen: ${specimen.title} from ${specimen.locality}`,
+      url: shareUrl,
+    };
+
+    if (navigator.share) {
+      try {
+        await navigator.share(shareData);
+        toast({
+          title: "Shared successfully",
+          description: "Specimen shared via native share dialog",
+        });
+        return;
+      } catch (err) {
+        if ((err as Error).name === "AbortError") {
+          return;
+        }
+        console.error("Share failed, trying clipboard:", err);
+      }
+    }
+
+    if (navigator.clipboard) {
+      try {
+        await navigator.clipboard.writeText(shareUrl);
+        toast({
+          title: "Link copied!",
+          description: "Specimen link copied to clipboard",
+        });
+      } catch (err) {
+        console.error("Copy failed:", err);
+        toast({
+          title: "Share failed",
+          description: "Unable to copy link to clipboard",
+          variant: "destructive",
+        });
+      }
+    } else {
+      toast({
+        title: "Sharing not supported",
+        description: "Your browser doesn't support sharing or clipboard access",
+        variant: "destructive",
+      });
     }
   };
 
@@ -45,6 +96,15 @@ export function SpecimenModal({ specimen, onClose, isFavorite, onToggleFavorite 
               {specimen.title}
             </h2>
             <div className="flex items-center gap-2">
+              <Button
+                onClick={handleShare}
+                variant="ghost"
+                size="icon"
+                className="flex-shrink-0"
+                data-testid="button-modal-share"
+              >
+                <Share2 size={20} className="text-muted-foreground" />
+              </Button>
               {onToggleFavorite && (
                 <Button
                   onClick={onToggleFavorite}
