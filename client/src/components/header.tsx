@@ -17,9 +17,10 @@ export function Header({ specimenCount, favoriteCount = 0, showFavoritesOnly = f
       <div className="bg-primary px-4 py-3">
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-3 flex-wrap">
-            <h1 className="text-2xl font-bold text-primary-foreground" data-testid="text-app-title">
-              e-rocks
-            </h1>
+            <div className="bg-white rounded-lg px-3 py-1.5 flex items-center gap-1" data-testid="text-app-title">
+              <span className="text-red-600 font-bold text-xl">e</span>
+              <span className="text-gray-800 font-bold text-xl">Rocks</span>
+            </div>
             <span className="text-primary-foreground/60">|</span>
             <span className="text-lg text-primary-foreground" data-testid="text-subtitle">
               TVM Cornish Minerals Demo
