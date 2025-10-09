@@ -240,6 +240,16 @@
   body {
     @apply font-sans antialiased bg-background text-foreground;
   }
+
+  /* Retro striped background for dark mode */
+  .dark body {
+    background-color: #4f4f4f;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #4f4f4f, #4f4f4f 1px,
+      #370606 1px, #370606 2px
+    );
+  }
 }
 
 /**
