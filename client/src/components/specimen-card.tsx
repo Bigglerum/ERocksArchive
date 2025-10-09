@@ -23,13 +23,13 @@ export function SpecimenCard({ specimen, onClick, isFavorite, onToggleFavorite }
             <Button
               size="icon"
               variant="ghost"
-              className="absolute -top-2 -left-2 z-10 h-8 w-8 bg-white/20 dark:bg-black/20 backdrop-blur-md hover:bg-white/30 dark:hover:bg-black/30"
+              className="absolute -top-3 -left-3 z-10 h-8 w-8 bg-white/20 dark:bg-black/20 backdrop-blur-md hover:bg-white/30 dark:hover:bg-black/30"
               onClick={onToggleFavorite}
               data-testid={`button-favorite-${specimen.nid}`}
             >
               <Heart
                 size={16}
-                className={isFavorite ? "fill-primary text-primary" : "text-white dark:text-gray-300"}
+                className={isFavorite ? "fill-primary text-primary" : "text-gray-500 dark:text-gray-300"}
               />
             </Button>
           )}
