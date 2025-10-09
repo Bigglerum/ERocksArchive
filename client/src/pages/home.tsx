@@ -2,7 +2,7 @@ import { useState, useMemo } from "react";
 import type { Specimen } from "@shared/schema";
 import { CORNISH_DATA } from "@/data/cornish-data";
 import { Header } from "@/components/header";
-import { SearchFilters } from "@/components/search-filters";
+import { SearchFilters, type SortOption, type SortDirection } from "@/components/search-filters";
 import { SpecimenCard } from "@/components/specimen-card";
 import { SpecimenModal } from "@/components/specimen-modal";
 import { EmptyState } from "@/components/empty-state";
@@ -13,6 +13,8 @@ export default function Home() {
   const [selectedMineralFilter, setSelectedMineralFilter] = useState("all");
   const [selectedSpecimen, setSelectedSpecimen] = useState<Specimen | null>(null);
   const [showFavoritesOnly, setShowFavoritesOnly] = useState(false);
+  const [sortBy, setSortBy] = useState<SortOption>("title");
+  const [sortDirection, setSortDirection] = useState<SortDirection>("asc");
   const { toggleFavorite, isFavorite, favoriteCount } = useFavorites();
 
   const allMinerals = useMemo(() => {
@@ -23,8 +25,8 @@ export default function Home() {
     return Array.from(minerals).sort();
   }, []);
 
-  const filteredSpecimens = useMemo(() => {
-    return CORNISH_DATA.specimens.filter((spec) => {
+  const filteredAndSortedSpecimens = useMemo(() => {
+    const filtered = CORNISH_DATA.specimens.filter((spec) => {
       const matchesSearch =
         searchTerm === "" ||
         spec.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -44,7 +46,35 @@ export default function Home() {
 
       return matchesSearch && matchesMineral && matchesFavorites;
     });
-  }, [searchTerm, selectedMineralFilter, showFavoritesOnly, isFavorite]);
+
+    const sorted = [...filtered].sort((a, b) => {
+      let compareValue = 0;
+
+      switch (sortBy) {
+        case "title":
+          compareValue = a.title.localeCompare(b.title);
+          break;
+        case "locality":
+          compareValue = a.locality_full.localeCompare(b.locality_full);
+          if (compareValue === 0) compareValue = a.title.localeCompare(b.title);
+          break;
+        case "sku":
+          compareValue = a.sku.localeCompare(b.sku);
+          if (compareValue === 0) compareValue = a.title.localeCompare(b.title);
+          break;
+        case "mineral":
+          const mineralA = a.minerals[0] || "";
+          const mineralB = b.minerals[0] || "";
+          compareValue = mineralA.localeCompare(mineralB);
+          if (compareValue === 0) compareValue = a.title.localeCompare(b.title);
+          break;
+      }
+
+      return sortDirection === "asc" ? compareValue : -compareValue;
+    });
+
+    return sorted;
+  }, [searchTerm, selectedMineralFilter, showFavoritesOnly, isFavorite, sortBy, sortDirection]);
 
   const getMineralCount = (mineral: string) => {
     return CORNISH_DATA.specimens.filter((s) =>
@@ -84,16 +114,20 @@ export default function Home() {
         allMinerals={allMinerals}
         totalSpecimens={CORNISH_DATA.specimens.length}
         getMineralCount={getMineralCount}
+        sortBy={sortBy}
+        sortDirection={sortDirection}
+        onSortChange={setSortBy}
+        onSortDirectionToggle={() => setSortDirection(sortDirection === "asc" ? "desc" : "asc")}
       />
 
       <div className="px-4 py-2 text-sm text-muted-foreground" data-testid="text-results-count">
-        {filteredSpecimens.length}{" "}
-        {filteredSpecimens.length === 1 ? "specimen" : "specimens"} found
+        {filteredAndSortedSpecimens.length}{" "}
+        {filteredAndSortedSpecimens.length === 1 ? "specimen" : "specimens"} found
       </div>
 
-      {filteredSpecimens.length > 0 ? (
+      {filteredAndSortedSpecimens.length > 0 ? (
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 p-4" data-testid="grid-specimens">
-          {filteredSpecimens.map((specimen) => (
+          {filteredAndSortedSpecimens.map((specimen) => (
             <SpecimenCard
               key={specimen.nid}
               specimen={specimen}

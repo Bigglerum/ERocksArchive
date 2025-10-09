@@ -1,4 +1,4 @@
-import { Search, X } from "lucide-react";
+import { Search, X, ArrowUpDown } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import {
@@ -9,6 +9,9 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 
+export type SortOption = "title" | "locality" | "sku" | "mineral";
+export type SortDirection = "asc" | "desc";
+
 interface SearchFiltersProps {
   searchTerm: string;
   onSearchChange: (value: string) => void;
@@ -17,6 +20,10 @@ interface SearchFiltersProps {
   allMinerals: string[];
   totalSpecimens: number;
   getMineralCount: (mineral: string) => number;
+  sortBy?: SortOption;
+  sortDirection?: SortDirection;
+  onSortChange?: (sortBy: SortOption) => void;
+  onSortDirectionToggle?: () => void;
 }
 
 export function SearchFilters({
@@ -27,6 +34,10 @@ export function SearchFilters({
   allMinerals,
   totalSpecimens,
   getMineralCount,
+  sortBy = "title",
+  sortDirection = "asc",
+  onSortChange,
+  onSortDirectionToggle,
 }: SearchFiltersProps) {
   return (
     <>
@@ -58,9 +69,9 @@ export function SearchFilters({
         </div>
       </div>
 
-      <div className="px-4 pb-4">
+      <div className="px-4 pb-4 flex gap-2">
         <Select value={selectedMineral} onValueChange={onMineralChange}>
-          <SelectTrigger className="w-full" data-testid="select-mineral-filter">
+          <SelectTrigger className="flex-1" data-testid="select-mineral-filter">
             <SelectValue placeholder={`All Minerals (${totalSpecimens})`} />
           </SelectTrigger>
           <SelectContent>
@@ -78,6 +89,37 @@ export function SearchFilters({
             ))}
           </SelectContent>
         </Select>
+
+        {onSortChange && (
+          <div className="flex gap-1">
+            <Select value={sortBy} onValueChange={onSortChange}>
+              <SelectTrigger className="w-[140px]" data-testid="select-sort">
+                <SelectValue />
+              </SelectTrigger>
+              <SelectContent>
+                <SelectItem value="title" data-testid="option-sort-title">Title</SelectItem>
+                <SelectItem value="locality" data-testid="option-sort-locality">Locality</SelectItem>
+                <SelectItem value="sku" data-testid="option-sort-sku">SKU</SelectItem>
+                <SelectItem value="mineral" data-testid="option-sort-mineral">Mineral</SelectItem>
+              </SelectContent>
+            </Select>
+            
+            {onSortDirectionToggle && (
+              <Button
+                variant="outline"
+                size="icon"
+                onClick={onSortDirectionToggle}
+                title={sortDirection === "asc" ? "Sort descending" : "Sort ascending"}
+                data-testid="button-sort-direction"
+              >
+                <ArrowUpDown
+                  size={16}
+                  className={sortDirection === "desc" ? "rotate-180" : ""}
+                />
+              </Button>
+            )}
+          </div>
+        )}
       </div>
     </>
   );
