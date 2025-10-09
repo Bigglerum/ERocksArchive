@@ -241,14 +241,15 @@
     @apply font-sans antialiased bg-background text-foreground;
   }
 
-  /* Retro striped background for dark mode */
+  /* Retro striped background for dark mode - fixed to body, doesn't scroll */
   .dark body {
-    background-color: #4f4f4f;
+    background-color: hsl(var(--background));
     background-image: repeating-linear-gradient(
       to bottom,
-      #4f4f4f, #4f4f4f 1px,
-      #370606 1px, #370606 2px
+      rgba(79, 79, 79, 0.15), rgba(79, 79, 79, 0.15) 1px,
+      rgba(55, 6, 6, 0.15) 1px, rgba(55, 6, 6, 0.15) 2px
     );
+    background-attachment: fixed;
   }
 }
 
