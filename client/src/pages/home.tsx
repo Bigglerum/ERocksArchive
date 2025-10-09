@@ -269,6 +269,7 @@ export default function Home() {
                   onClick={() => handleCardClick(specimen)}
                   isFavorite={!comparisonMode && isFavorite(specimen.nid)}
                   onToggleFavorite={!comparisonMode ? (e) => handleToggleFavorite(specimen.nid, e) : undefined}
+                  onMineralClick={(mineral) => setSelectedMineralFilter(mineral)}
                 />
                 {comparisonMode && isSelected && (
                   <div className="absolute top-2 left-2 bg-primary text-primary-foreground rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold z-10" data-testid={`badge-selected-${specimen.nid}`}>

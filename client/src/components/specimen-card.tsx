@@ -8,9 +8,10 @@ interface SpecimenCardProps {
   onClick: () => void;
   isFavorite?: boolean;
   onToggleFavorite?: (e: React.MouseEvent) => void;
+  onMineralClick?: (mineral: string, e: React.MouseEvent) => void;
 }
 
-export function SpecimenCard({ specimen, onClick, isFavorite, onToggleFavorite }: SpecimenCardProps) {
+export function SpecimenCard({ specimen, onClick, isFavorite, onToggleFavorite, onMineralClick }: SpecimenCardProps) {
   return (
     <div
       onClick={onClick}
@@ -69,10 +70,14 @@ export function SpecimenCard({ specimen, onClick, isFavorite, onToggleFavorite }
               <Badge
                 key={mineral}
                 variant="outline"
-                className="text-xs bg-primary/10 text-primary border-primary/20"
+                className="text-xs bg-primary/10 text-primary border-primary/20 cursor-pointer hover:bg-primary/20 transition-colors"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onMineralClick?.(mineral, e);
+                }}
                 data-testid={`badge-mineral-${mineral.toLowerCase().replace(/\s+/g, '-')}`}
               >
-                {mineral}
+                #{mineral}
               </Badge>
             ))}
           </div>
