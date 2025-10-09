@@ -9,7 +9,14 @@ import { ComparisonModal } from "@/components/comparison-modal";
 import { EmptyState } from "@/components/empty-state";
 import { useFavorites } from "@/hooks/use-favorites";
 import { Button } from "@/components/ui/button";
-import { GitCompare, X } from "lucide-react";
+import { GitCompare, X, Download } from "lucide-react";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
+import { exportToJSON, exportToPDF } from "@/utils/export";
 
 export default function Home() {
   const [searchTerm, setSearchTerm] = useState("");
@@ -161,6 +168,36 @@ export default function Home() {
           {filteredAndSortedSpecimens.length === 1 ? "specimen" : "specimens"} found
         </div>
         <div className="flex items-center gap-2">
+          {!comparisonMode && (
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button
+                  variant="outline"
+                  size="sm"
+                  disabled={filteredAndSortedSpecimens.length === 0}
+                  data-testid="button-export"
+                >
+                  <Download size={16} className="mr-1" />
+                  Export
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                <DropdownMenuItem
+                  onClick={() => exportToJSON(filteredAndSortedSpecimens)}
+                  data-testid="option-export-json"
+                >
+                  Export as JSON
+                </DropdownMenuItem>
+                <DropdownMenuItem
+                  onClick={() => exportToPDF(filteredAndSortedSpecimens)}
+                  data-testid="option-export-pdf"
+                >
+                  Export as PDF
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
+          )}
+          
           {!comparisonMode ? (
             <Button
               variant="outline"
