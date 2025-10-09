@@ -160,6 +160,7 @@ export default function Home() {
         favoriteCount={favoriteCount}
         showFavoritesOnly={showFavoritesOnly}
         onToggleFavorites={() => setShowFavoritesOnly(!showFavoritesOnly)}
+        onHomeClick={clearFilters}
       />
 
       <SearchFilters

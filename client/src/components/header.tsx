@@ -7,9 +7,10 @@ interface HeaderProps {
   favoriteCount?: number;
   showFavoritesOnly?: boolean;
   onToggleFavorites?: () => void;
+  onHomeClick?: () => void;
 }
 
-export function Header({ specimenCount, favoriteCount = 0, showFavoritesOnly = false, onToggleFavorites }: HeaderProps) {
+export function Header({ specimenCount, favoriteCount = 0, showFavoritesOnly = false, onToggleFavorites, onHomeClick }: HeaderProps) {
   const { theme, toggleTheme } = useTheme();
 
   return (
@@ -17,7 +18,11 @@ export function Header({ specimenCount, favoriteCount = 0, showFavoritesOnly = f
       <div className="bg-primary px-4 py-3">
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-3 flex-wrap">
-            <div className="bg-white rounded-lg px-3 py-1.5 flex items-center" data-testid="text-app-title">
+            <div 
+              className="bg-white rounded-lg px-3 py-1.5 flex items-center cursor-pointer hover:opacity-90 transition-opacity" 
+              onClick={onHomeClick}
+              data-testid="text-app-title"
+            >
               <span className="text-red-600 font-bold text-xl">e</span>
               <span className="text-gray-800 font-bold text-xl">-</span>
               <span className="text-gray-800 font-bold text-xl">Rocks</span>
