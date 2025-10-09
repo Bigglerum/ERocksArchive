@@ -5,6 +5,7 @@ export const specimenSchema = z.object({
   nid: z.number(),
   title: z.string(),
   sku: z.string(),
+  description: z.string(),
   image: z.string().url(),
   minerals: z.array(z.string()),
   locality: z.string(),

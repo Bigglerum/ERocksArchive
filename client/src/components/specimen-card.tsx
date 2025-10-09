@@ -62,6 +62,9 @@ export function SpecimenCard({ specimen, onClick, isFavorite, onToggleFavorite }
               {specimen.locality_full}
             </span>
           </div>
+          <p className="text-xs text-muted-foreground/90 mb-2 line-clamp-3" data-testid={`text-description-${specimen.nid}`}>
+            {specimen.description.replace(/\r\n/g, ' ').replace(/&nbsp;/g, ' ').trim()}
+          </p>
           <div className="flex flex-wrap gap-1">
             {specimen.minerals.map((mineral) => (
               <Badge

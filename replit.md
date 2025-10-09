@@ -2,7 +2,7 @@
 
 ## Overview
 
-The e-Rocks Archive is a React-based web application for browsing and viewing a collection of 87 TVM Cornish mineral specimens. The application provides a comprehensive gallery-style interface with advanced search/filtering capabilities, detailed specimen views, favorites management, comparison tools, collection export, and specimen sharing features. The design system is inspired by specialized catalog and collection management applications with a professional, mineral-focused aesthetic.
+The e-Rocks Archive is a React-based web application for browsing and viewing a collection of 86 TVM Cornish mineral specimens. The application provides a comprehensive gallery-style interface with advanced search/filtering capabilities, detailed specimen views, favorites management, comparison tools, collection export, and specimen sharing features. The design system is inspired by specialized catalog and collection management applications with a professional, mineral-focused aesthetic.
 
 This is a proof-of-concept (POC) application that uses embedded static data rather than a dynamic database, making it lightweight and ideal for demonstration purposes. The architecture supports future expansion to a full database-driven system.
 
@@ -97,7 +97,7 @@ Preferred communication style: Simple, everyday language.
 
 **Current Implementation:**
 - Static JSON data embedded in TypeScript file
-- 87 specimen records with complete metadata
+- 86 specimen records with complete metadata
 - Type safety enforced through Zod schemas
 - localStorage for favorites/bookmarks persistence
 

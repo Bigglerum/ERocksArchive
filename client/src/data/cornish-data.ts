@@ -1,3 +1,1074 @@
 import type { CollectionData } from "@shared/schema";
 
-export const CORNISH_DATA: CollectionData = {"total":87,"collection":"TVM Cornish Minerals","specimens":[{"nid":22628,"title":"Native Copper & Cuprite","sku":"TVM678126","image":"https://e-rocks.com/sites/erocks/files/item-images/1/2018-10-11/001w01.jpg","minerals":["Copper","Cuprite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":48426,"title":"Native Copper & Cuprite","sku":"TVM570662","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-12-23/001W02_5.jpg","minerals":["Copper","Cuprite"],"locality":"Redruth","locality_full":"Redruth, Cornwall, England, UK"},{"nid":202424,"title":"Siderite On Chalcedony","sku":"TVM605550","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-08-02/003T02.jpg","minerals":["Siderite","Chalcedony"],"locality":"Penlee Quarry","locality_full":"Penlee Quarry, Cornwall, England, UK"},{"nid":484365,"title":"Chalcopyrite","sku":"TVM510694","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2015-11-19/00dopper3T_0.jpg","minerals":["Chalcopyrite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":486494,"title":"Quartz","sku":"TVM511532","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2015-11-26/003W_1.jpg","minerals":["Quartz"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":499815,"title":"Cassiterite","sku":"TVM515917","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-01-03/003T_1.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":581026,"title":"Calcite & Francolite","sku":"TVM520143","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-02-03/001W.jpg","minerals":["Calcite","Francolite"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":594191,"title":"Chalcopyrite Var Blister Copper","sku":"TVM524455","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-03-08/066W04.jpg","minerals":["Chalcopyrite","Blister Copper"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":601555,"title":"Malachite On Cuprite & Copper","sku":"TVM540177","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-03-27/076W03.jpg","minerals":["Malachite","Cuprite","Copper"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":610086,"title":"Cassiterite","sku":"TVM540243","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-04-10/057T02.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":611064,"title":"Aragonite & Malachite With Azurite","sku":"TVM540300","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-04-12/062W02.jpg","minerals":["Aragonite","Malachite","Azurite"],"locality":"Binner Downs","locality_full":"Binner Downs, Cornwall, England, UK"},{"nid":688293,"title":"Cassiterite & Muscovite","sku":"TVM560179","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-08-04/001W02_11.jpg","minerals":["Cassiterite","Muscovite"],"locality":"Perran Iron Lode","locality_full":"Perran Iron Lode, Cornwall, England, UK"},{"nid":727437,"title":"Calcite","sku":"TVM570635","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-10-08/066T02_0.jpg","minerals":["Calcite"],"locality":"Botallack Mine","locality_full":"Botallack Mine, Cornwall, England, UK"},{"nid":727483,"title":"Chrysocolla","sku":"TVM570639","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-10-08/030T03.jpg","minerals":["Chrysocolla"],"locality":"Wheal Phoenix","locality_full":"Wheal Phoenix, Cornwall, England, UK"},{"nid":727604,"title":"Malachite With Azurite","sku":"TVM570653","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-10-08/004W03_0.jpg","minerals":["Malachite","Azurite"],"locality":"Herodsfoot","locality_full":"Herodsfoot, Cornwall, England, UK"},{"nid":727653,"title":"Chalcopyrite","sku":"TVM570660","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-10-08/045T04.jpg","minerals":["Chalcopyrite"],"locality":"Wheal Unity","locality_full":"Wheal Unity, Cornwall, England, UK"},{"nid":727669,"title":"Chrysocolla","sku":"TVM570664","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-10-08/032T03.jpg","minerals":["Chrysocolla"],"locality":"Wheal Phoenix","locality_full":"Wheal Phoenix, Cornwall, England, UK"},{"nid":758969,"title":"Quartz","sku":"TVM585005","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/089W02.jpg","minerals":["Quartz"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":759029,"title":"Cassiterite","sku":"TVM585015","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/022T04.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759118,"title":"Fluorite","sku":"TVM585025","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/004W01_4.jpg","minerals":["Fluorite"],"locality":"St Austell","locality_full":"St Austell, Cornwall, England, UK"},{"nid":759149,"title":"Cassiterite","sku":"TVM585031","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/017T04.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759166,"title":"Fluorite","sku":"TVM585035","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/008W02_1.jpg","minerals":["Fluorite"],"locality":"St Austell","locality_full":"St Austell, Cornwall, England, UK"},{"nid":759227,"title":"Chalcopyrite & Quartz","sku":"TVM585043","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/074W02.jpg","minerals":["Chalcopyrite","Quartz"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759254,"title":"Cassiterite","sku":"TVM585049","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/013T04.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759284,"title":"Malachite","sku":"TVM585053","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/011T03.jpg","minerals":["Malachite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759304,"title":"Copper","sku":"TVM585057","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/023W03.jpg","minerals":["Copper"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759359,"title":"Cassiterite","sku":"TVM585063","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/040T04.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759397,"title":"Cassiterite","sku":"TVM585067","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/036T04.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759476,"title":"Fluorite","sku":"TVM585077","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/002W02_5.jpg","minerals":["Fluorite"],"locality":"St Austell","locality_full":"St Austell, Cornwall, England, UK"},{"nid":759495,"title":"Cassiterite","sku":"TVM585081","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/041T04.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759513,"title":"Liroconite","sku":"TVM585085","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/009T03.jpg","minerals":["Liroconite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759532,"title":"Fluorite","sku":"TVM585089","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/003W01_5.jpg","minerals":["Fluorite"],"locality":"St Austell","locality_full":"St Austell, Cornwall, England, UK"},{"nid":759551,"title":"Cassiterite","sku":"TVM585093","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/044T04.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759574,"title":"Cassiterite","sku":"TVM585097","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/021T04.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759605,"title":"Cassiterite","sku":"TVM585101","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/039T04.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759623,"title":"Sphalerite","sku":"TVM585105","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/060T03.jpg","minerals":["Sphalerite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":759677,"title":"Quartz","sku":"TVM585113","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/085W02.jpg","minerals":["Quartz"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":759706,"title":"Quartz","sku":"TVM585117","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-27/084W02.jpg","minerals":["Quartz"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":761042,"title":"Malachite","sku":"TVM586449","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-12-01/001W01_11.jpg","minerals":["Malachite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":761161,"title":"Quartz","sku":"TVM586461","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-12-01/088W02.jpg","minerals":["Quartz"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":761201,"title":"Quartz","sku":"TVM586465","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-12-01/087W02.jpg","minerals":["Quartz"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":761328,"title":"Aragonite & Malachite","sku":"TVM586477","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-12-01/004W01_7.jpg","minerals":["Aragonite","Malachite"],"locality":"Binner Downs","locality_full":"Binner Downs, Cornwall, England, UK"},{"nid":786768,"title":"Cuprite & Malachite With Azurite","sku":"TVM595013","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-01-04/003T01_1.jpg","minerals":["Cuprite","Malachite","Azurite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":788001,"title":"Brochantite","sku":"TVM595157","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-01-06/001T01_1.jpg","minerals":["Brochantite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":803639,"title":"Sphalerite & Quartz","sku":"TVM600149","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-02-02/003W01_4.jpg","minerals":["Sphalerite","Quartz"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":845354,"title":"Cuprite","sku":"TVM610167","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-14/001T01_4.jpg","minerals":["Cuprite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":847296,"title":"Chalcopyrite With Cassiterite & Arsenopyrite","sku":"TVM610363","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-18/001W01_5.jpg","minerals":["Chalcopyrite","Cassiterite","Arsenopyrite"],"locality":"Botallack Mine","locality_full":"Botallack Mine, Cornwall, England, UK"},{"nid":847320,"title":"Chalcopyrite","sku":"TVM610367","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-18/002W01_3.jpg","minerals":["Chalcopyrite"],"locality":"Botallack Mine","locality_full":"Botallack Mine, Cornwall, England, UK"},{"nid":1110331,"title":"Liroconite","sku":"TVM735099","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-11-29/BB89A00A-3DCA-4A8A-878E-C19E79E87B34.jpg","minerals":["Liroconite"],"locality":"Wheal Gorland","locality_full":"Wheal Gorland, Cornwall, England, UK"},{"nid":1112082,"title":"Native Copper & Cuprite","sku":"TVM735273","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-12-02/E8C88E5E-EA8D-47A0-8B54-32A77CB7BBD4.jpg","minerals":["Copper","Cuprite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1113419,"title":"Fluorite","sku":"TVM735403","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-12-05/7D68DC0A-AA15-4E38-B0AF-E34FF3AB63C9.jpg","minerals":["Fluorite"],"locality":"St Austell","locality_full":"St Austell, Cornwall, England, UK"},{"nid":1114043,"title":"Fluorite","sku":"TVM735465","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-12-06/E23EEAF5-82B9-4D97-8CB5-913E0DB8ADD6.jpg","minerals":["Fluorite"],"locality":"St Austell","locality_full":"St Austell, Cornwall, England, UK"},{"nid":1114088,"title":"Malachite","sku":"TVM735469","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-12-06/EFE1F50A-5C55-4C8E-861C-97049E4EB086.jpg","minerals":["Malachite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1150359,"title":"Cuprite & Malachite","sku":"TVM749099","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-03-14/A8D64FD9-CDCC-4524-9D62-90E86D7EBA6B.jpg","minerals":["Cuprite","Malachite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1166854,"title":"Liroconite & Quartz With Azurite & Malachite","sku":"TVM755241","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-04-25/5EABA5DD-A0E9-4EA1-ABF7-8EE79BFE3AED.jpg","minerals":["Liroconite","Quartz","Azurite","Malachite"],"locality":"Wheal Gorland","locality_full":"Wheal Gorland, Cornwall, England, UK"},{"nid":1195109,"title":"Arsenopyrite","sku":"TVM765253","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-06-27/F1A95BD1-B2CF-42E5-A2A1-BDE35A52B9AA.jpg","minerals":["Arsenopyrite"],"locality":"Wheal Maid","locality_full":"Wheal Maid, Cornwall, England, UK"},{"nid":1214697,"title":"Cuprite","sku":"TVM770187","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-08-08/DA7E2AA8-D22F-4568-A11A-9C1CB62D4FD8.jpg","minerals":["Cuprite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1253800,"title":"Cassiterite","sku":"TVM780293","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-10-31/9F60AA2F-ACB7-4CB4-B0B2-FA6ACC0FB4DC.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1253829,"title":"Chalcopyrite","sku":"TVM780299","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-10-31/E9E54C01-3CA1-4EED-AE60-27FE0CA5BE83.jpg","minerals":["Chalcopyrite"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":1253837,"title":"Liroconite","sku":"TVM780301","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-10-31/6E6DCFAD-C4F1-4C88-B4F6-0BA71F1DFBED.jpg","minerals":["Liroconite"],"locality":"Wheal Gorland","locality_full":"Wheal Gorland, Cornwall, England, UK"},{"nid":1258168,"title":"Liroconite","sku":"TVM781201","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-11-10/2C71ED62-BB11-4CD8-A68D-2E4F0B5E5E8A.jpg","minerals":["Liroconite"],"locality":"Wheal Gorland","locality_full":"Wheal Gorland, Cornwall, England, UK"},{"nid":1275616,"title":"Malachite With Cuprite","sku":"TVM785283","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-12-19/2AD061BB-1ED6-473E-B6C6-4CF3FD6025D8.jpg","minerals":["Malachite","Cuprite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1291072,"title":"Cassiterite & Chalcopyrite With Muscovite & Chlorite","sku":"TVM790147","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-01-23/A3B2AB2C-D6E6-490A-801F-F933B07EDCF8.jpg","minerals":["Cassiterite","Chalcopyrite","Muscovite","Chlorite"],"locality":"Perran Iron Lode","locality_full":"Perran Iron Lode, Cornwall, England, UK"},{"nid":1301098,"title":"Cassiterite","sku":"TVM792153","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-02-13/E2A70EE9-C47A-4FA7-9494-C0EB10A14AFE.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1304333,"title":"Chalcopyrite","sku":"TVM792797","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-02-20/30AA5FE8-2AA8-4FA8-B2D1-DA4E6E23DEBE.jpg","minerals":["Chalcopyrite"],"locality":"Wheal Unity","locality_full":"Wheal Unity, Cornwall, England, UK"},{"nid":1306569,"title":"Arsenopyrite","sku":"TVM793241","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-02-25/76C654F6-7086-4D06-9D8D-1A8AF4F04FD0.jpg","minerals":["Arsenopyrite"],"locality":"Wheal Maid","locality_full":"Wheal Maid, Cornwall, England, UK"},{"nid":1329906,"title":"Liroconite & Quartz With Azurite & Malachite","sku":"TVM799993","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-04-29/2C2EC98B-25E6-4C89-B0D9-D7823BF0D875.jpg","minerals":["Liroconite","Quartz","Azurite","Malachite"],"locality":"Wheal Gorland","locality_full":"Wheal Gorland, Cornwall, England, UK"},{"nid":1349936,"title":"Cassiterite & Chalcopyrite","sku":"TVM805017","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-06-17/B109DCCB-C063-4FF0-A8BA-2A0F8E1913F3.jpg","minerals":["Cassiterite","Chalcopyrite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1356175,"title":"Cassiterite With Chalcopyrite","sku":"TVM806549","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-07-02/8CF58AB6-8F84-4821-B6AD-DAEB81DA5A52.jpg","minerals":["Cassiterite","Chalcopyrite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1390813,"title":"Malachite","sku":"TVM815121","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-09-17/33AF13C1-E1FE-441F-A72B-C0BC7287CD17.jpg","minerals":["Malachite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1396682,"title":"Liroconite","sku":"TVM816587","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-09-30/CE6B0E76-C50C-41E8-8C93-53AC6D42E673.jpg","minerals":["Liroconite"],"locality":"Wheal Gorland","locality_full":"Wheal Gorland, Cornwall, England, UK"},{"nid":1486370,"title":"Cassiterite","sku":"TVM837963","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2021-04-08/5DFD3B7E-77A1-478A-9D47-3E3FF2E16A04.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1514748,"title":"Cuprite","sku":"TVM844865","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2021-06-03/5C2F0CF5-38A3-49D9-A2E3-CB6AB81A5E26.jpg","minerals":["Cuprite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1592551,"title":"Pyromorphite","sku":"TVM864341","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2021-11-18/8090C9BF-9DD7-42B3-A3E9-62E9BD08C5F8.jpg","minerals":["Pyromorphite"],"locality":"Wheal Gorland","locality_full":"Wheal Gorland, Cornwall, England, UK"},{"nid":1656308,"title":"Cassiterite & Chalcopyrite With Quartz","sku":"TVM880037","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-03-31/34B1DEBE-A5C8-4D39-BBC9-5B8BD43A5AC4.jpg","minerals":["Cassiterite","Chalcopyrite","Quartz"],"locality":"Wheal Remfry","locality_full":"Wheal Remfry, Cornwall, England, UK"},{"nid":1692613,"title":"Cuprite With Malachite","sku":"TVM888945","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-06-09/8C7EC2D6-8867-4CE2-B0B6-4C13ED8FC52A.jpg","minerals":["Cuprite","Malachite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1698598,"title":"Calcite & Quartz","sku":"TVM890355","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-06-23/9F26ACEA-EF16-4A8A-9C4D-4A95FFA7F3DC.jpg","minerals":["Calcite","Quartz"],"locality":"Herodsfoot","locality_full":"Herodsfoot, Cornwall, England, UK"},{"nid":1741738,"title":"Chalcopyrite & Quartz With Fluorite","sku":"TVM900509","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-09-22/2ACA04F2-4B79-4D96-9F2C-10FB60FBB1B3.jpg","minerals":["Chalcopyrite","Quartz","Fluorite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1749063,"title":"Chalcopyrite & Quartz With Cassiterite & Fluorite","sku":"TVM903261","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-10-13/C54FC5AF-5E58-440E-8E05-6FA8D93FE064.jpg","minerals":["Chalcopyrite","Quartz","Cassiterite","Fluorite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1752846,"title":"Chalcopyrite & Quartz With Cassiterite & Fluorite","sku":"TVM904683","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-10-27/2E1DD86D-EFD6-4BFB-8BB2-AA6387F43CEC.jpg","minerals":["Chalcopyrite","Quartz","Cassiterite","Fluorite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1766324,"title":"Chalcopyrite & Quartz With Fluorite","sku":"TVM909703","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-08/E1CB0A80-E8BD-4E66-BE61-BE1062C04039.jpg","minerals":["Chalcopyrite","Quartz","Fluorite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1783866,"title":"Turquoise","sku":"TVM915381","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2023-01-19/BA0BB9D2-9FA9-4302-96BD-A2B10E67334C.jpg","minerals":["Turquoise"],"locality":"Gunheath Pit, St Austell","locality_full":"Gunheath Pit, St Austell, Cornwall, England, UK"},{"nid":1783879,"title":"Turquoise","sku":"TVM915383","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2023-01-19/1D1CD025-A70E-409C-8DED-FB4DA3F3E5A6.jpg","minerals":["Turquoise"],"locality":"Gunheath Pit, St Austell","locality_full":"Gunheath Pit, St Austell, Cornwall, England, UK"},{"nid":1783914,"title":"Turquoise","sku":"TVM915389","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2023-01-19/F0EFEE40-46E7-4E5E-8D0C-5F91F8ACD8C2.jpg","minerals":["Turquoise"],"locality":"Gunheath Pit, St Austell","locality_full":"Gunheath Pit, St Austell, Cornwall, England, UK"},{"nid":1783926,"title":"Turquoise","sku":"TVM915391","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2023-01-19/70E3B17F-A7C3-4CE8-8EA2-0E9ACCFECF86.jpg","minerals":["Turquoise"],"locality":"Gunheath Pit, St Austell","locality_full":"Gunheath Pit, St Austell, Cornwall, England, UK"},{"nid":1788764,"title":"Turquoise","sku":"TVM916631","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2023-01-04/5FD60D54-5F89-465E-8E3E-028362388CB6.jpg","minerals":["Turquoise"],"locality":"Gunheath Pit, St Austell","locality_full":"Gunheath Pit, St Austell, Cornwall, England, UK"},{"nid":1829629,"title":"Chalcopyrite & Quartz With Fluorite","sku":"TVM956018","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2023-01-13/7A3FD4E6-0EB8-4D5C-82E4-01DEA8872B48.jpg","minerals":["Chalcopyrite","Quartz","Fluorite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"}]};
+export const CORNISH_DATA: CollectionData = {
+  "total": 86,
+  "collection": "TVM Cornish Minerals",
+  "specimens": [
+    {
+      "nid": 22628,
+      "title": "Native Copper & Cuprite",
+      "sku": "TVM678126",
+      "description": "An irregular quartz and chlorite matrix is filled wth aborescent crystalline copper extending out onto the face of the specimen where it is heavily populated with ruby red crystalline cuprite. There are some more unusual dodecahedral crystals of cuprite present.\r\n\r\nVery old specimen with historic European label pasted to the back - noting Cuprit - Cornwall.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/1/2018-10-11/001w01.jpg",
+      "minerals": [
+        "Copper",
+        "Cuprite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 48426,
+      "title": "Native Copper & Cuprite",
+      "sku": "TVM570662",
+      "description": "A fine combination specimen of quartz stringers cuprite and native copper grown together in a mass.\r\n\r\nThe crystallisation of the copper and cuprite is superb with elongated Spinel Law crystals to 1cm. The more abundant cuprite are in sharp octahedra to around 3mm.\r\n\r\nTo add to this, there is an excellent old Krantz label to accompany.\r\n\r\nA lovely old and valuable Cornish specimen.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-12-23/001W02_5.jpg",
+      "minerals": [
+        "Copper",
+        "Cuprite"
+      ],
+      "locality": "Redruth",
+      "locality_full": "Redruth, Cornwall, England, UK"
+    },
+    {
+      "nid": 202424,
+      "title": "Siderite On Chalcedony",
+      "sku": "TVM605550",
+      "description": "A matrix containing a quartz lined cavity is further lined with brownish chalcedony topped with nice isolated rounded rhombs of siderite.\r\n\r\nWell crystallised throughout and a nice Cornish siderite specimen.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-08-02/003T02.jpg",
+      "minerals": [
+        "Siderite",
+        "Chalcedony"
+      ],
+      "locality": "Penlee Quarry",
+      "locality_full": "Penlee Quarry, Cornwall, England, UK"
+    },
+    {
+      "nid": 484365,
+      "title": "Chalcopyrite",
+      "sku": "TVM510694",
+      "description": "A mass of chalcopyrite crystals with numerous tetragonal crystals combined with pearly rhombs of dolomite to the face.\r\n\r\nThere is a nice iridescent patina to the chalcopyrite.\r\n\r\nLocation not known - original pasted label says Cornwall, Bartlet suggests Redruth area.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2015-11-19/00dopper3T_0.jpg",
+      "minerals": [
+        "Chalcopyrite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 486494,
+      "title": "Quartz",
+      "sku": "TVM511532",
+      "description": "A little dome of iron tinted quartz crystals from the Freeman's Cornish suite.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2015-11-26/003W_1.jpg",
+      "minerals": [
+        "Quartz"
+      ],
+      "locality": "Geevor Mine",
+      "locality_full": "Geevor Mine, Cornwall, England, UK"
+    },
+    {
+      "nid": 499815,
+      "title": "Cassiterite",
+      "sku": "TVM515917",
+      "description": "A&nbsp; vuggy dense cassiterite rich matrix with exposed pockets full of quite sharply terminated cassiterite crystals.\r\n\r\nOld collection material but with no locality attribution apart from Cornwall.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-01-03/003T_1.jpg",
+      "minerals": [
+        "Cassiterite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 581026,
+      "title": "Calcite & Francolite",
+      "sku": "TVM520143",
+      "description": "Super little waxy cream coloured six sided crystals of calcite on a matrix of carbonates coated with greenish/red oxides, also with a good coverage of small brownish francolite.\r\n\r\nAn unusual little Cornish calcite, with a Mineral World (Redruth) label.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-02-03/001W.jpg",
+      "minerals": [
+        "Calcite",
+        "Francolite"
+      ],
+      "locality": "Geevor Mine",
+      "locality_full": "Geevor Mine, Cornwall, England, UK"
+    },
+    {
+      "nid": 594191,
+      "title": "Chalcopyrite Var Blister Copper",
+      "sku": "TVM524455",
+      "description": "Good example of this typically Cornish variety of chalcopyrite formed in shimmering botroidal masses over vuggy massive crystalline chalcopyrite and a few quartz crystals.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-03-08/066W04.jpg",
+      "minerals": [
+        "Chalcopyrite",
+        "Blister Copper"
+      ],
+      "locality": "Carn Brea Mine, Illogan",
+      "locality_full": "Carn Brea Mine, Illogan, Cornwall, England, UK"
+    },
+    {
+      "nid": 595082,
+      "title": "Olivenite",
+      "sku": "TVM524771",
+      "description": "Small but classic Cornish example of this arsenate mineral, featuring several excellent terminated crystals formed as a face across a quartz matrix.\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-03-10/0004BIG.jpg",
+      "minerals": [
+        "Olivenite"
+      ],
+      "locality": "Wheal Gorland, St Day",
+      "locality_full": "Wheal Gorland, St Day, Cornwall, England, UK"
+    },
+    {
+      "nid": 612470,
+      "title": "Pyromorphite",
+      "sku": "TVM530916",
+      "description": "A craggy quartz rich gossan is covered with rich velvety green druses of pale green pyromorphite.\r\n\r\nIn places the crystal density is light, leaving the matrix showing through.\r\n\r\nCrystals are small, but excellent when viewed under magnification.\r\n\r\nSuperb Cornish locality pyromorphite - Ex Fisk.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-04-21/0000007T_0.jpg",
+      "minerals": [
+        "Pyromorphite"
+      ],
+      "locality": "Trevinnick Mine, St Kew",
+      "locality_full": "Trevinnick Mine, St Kew, Cornwall, England, UK"
+    },
+    {
+      "nid": 617348,
+      "title": "Goethite",
+      "sku": "TVM532576",
+      "description": "A matrix free mass of botryoidal goethite with different colour hues of reddish and shiny blue black as well as a partial white coating.\r\n\r\nIn its own way very attractive, from a Classic Cornish locality.\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-05-02/000016W01.jpg",
+      "minerals": [
+        "Goethite"
+      ],
+      "locality": "Royal Restormel Mine, Lostwithiel",
+      "locality_full": "Royal Restormel Mine, Lostwithiel, Cornwall, England, UK"
+    },
+    {
+      "nid": 617755,
+      "title": "Cornwallite",
+      "sku": "TVM532738",
+      "description": "A barite matrix is lightly filled with masses of bright green balls of cornwallite.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-05-03/000000016W02.jpg",
+      "minerals": [
+        "Cornwallite"
+      ],
+      "locality": "Clara Mine, Oberwolfach, Freiburg Region",
+      "locality_full": "Clara Mine, Oberwolfach, Freiburg Region, Cornwall, England, UK"
+    },
+    {
+      "nid": 623186,
+      "title": "Dufrénite",
+      "sku": "TVM534849",
+      "description": "Here is an interesting specimen with a pasted old label.\r\n\r\nIt comprises of a reddish black iron-rich matrix with masses of flat green-brown radiating crystals.\r\n\r\nNice specimen from an old Austrian collection, dating to Pre WWI - labelled Cornwall.\r\n\r\nInteresting!\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-05-16/0004T_0.jpg",
+      "minerals": [
+        "Dufrénite"
+      ],
+      "locality": "Phoenix United Mine, Minions, Linkinhorne",
+      "locality_full": "Phoenix United Mine, Minions, Linkinhorne, Cornwall, England, UK"
+    },
+    {
+      "nid": 625274,
+      "title": "Cornwallite & Olivenite With Quartz",
+      "sku": "TVM535579",
+      "description": "A vug in baryte matrix filled with blades of the same obscured by clear quartz with larger sparse olive green crystals and abundant blue green balls of cornwallite.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-05-21/0002T_1.jpg",
+      "minerals": [
+        "Cornwallite",
+        "Olivenite",
+        "Quartz"
+      ],
+      "locality": "La Garrot Mine, Bas Hérival, Faymnont, Val-d'Ajol, Vosges",
+      "locality_full": "La Garrot Mine, Bas Hérival, Faymnont, Val-d'Ajol, Vosges, Cornwall, England, UK"
+    },
+    {
+      "nid": 637269,
+      "title": "Cornwallite With Baryte Fluorite & Quartz",
+      "sku": "TVM539108",
+      "description": "Limonite stained baryte quartz and fluorite pocket matrix with masses of hemispheres and coating of cornwallite over the other crystals.\r\n\r\nOlder specimen, alas there is a contact to one of the baryte tips, nevertheless some great colour and form in the recesses.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-06-15/0005T_0.jpg",
+      "minerals": [
+        "Cornwallite",
+        "Baryte",
+        "Fluorite",
+        "Quartz"
+      ],
+      "locality": "Clara Mine, Oberwolfach, Freiburg Region",
+      "locality_full": "Clara Mine, Oberwolfach, Freiburg Region, Cornwall, England, UK"
+    },
+    {
+      "nid": 649501,
+      "title": "Amethyst",
+      "sku": "TVM542820",
+      "description": "A granite backed vug of paler rugged crystals of amethyst.\r\n\r\nThe pocket is pinched with crystals contacted around the edges.\r\n\r\nFair locality Cornish amethyst,\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-07-12/0003T01_3.jpg",
+      "minerals": [
+        "Amethyst"
+      ],
+      "locality": "Gunheath Pit, St Austell",
+      "locality_full": "Gunheath Pit, St Austell, Cornwall, England, UK"
+    },
+    {
+      "nid": 661498,
+      "title": "Albite",
+      "sku": "TVM546674",
+      "description": "Lots of blocky lustrous partially transparent crystals of albite clinging to a cleft in schist matrix with associated quartz, some broken.\r\n\r\nA few strands of vegetable matter are also present.\r\n\r\nGood specimen from this spectacular locality on the North Cornwall coast.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-08-11/001W01_16.jpg",
+      "minerals": [
+        "Albite"
+      ],
+      "locality": "Lanterdan Quarry, Tintagel",
+      "locality_full": "Lanterdan Quarry, Tintagel, Cornwall, England, UK"
+    },
+    {
+      "nid": 670313,
+      "title": "Quartz Psm Fluorite",
+      "sku": "TVM549358",
+      "description": "This is a very good and rare specimen of quartz psm fluorite octahedrons on matrix.\r\n\r\nOld time specimen - very reminiscent of the quartz - flourite pseudomorphs collected at Wheal Mary Ann in Cornwall.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-09-02/0002T01.jpg",
+      "minerals": [
+        "Quartz",
+        "Fluorite"
+      ],
+      "locality": "Arnbruck, Lower Bavaria",
+      "locality_full": "Arnbruck, Lower Bavaria, Cornwall, England, UK"
+    },
+    {
+      "nid": 707327,
+      "title": "Pyromorphite",
+      "sku": "TVM563085",
+      "description": "A craggy quartz rich gossan is covered with rich velvety green masses of deep green pyromorphite to considerable depth in a concave array.\r\n\r\nThe crystal density is very heavy.\r\n\r\nThough some breakages the crystals are excellent.\r\n\r\nSuperb Cornish locality pyromorphite.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-09/001W01_1.jpg",
+      "minerals": [
+        "Pyromorphite"
+      ],
+      "locality": "Wheal Pool, Helston",
+      "locality_full": "Wheal Pool, Helston, Cornwall, England, UK"
+    },
+    {
+      "nid": 714966,
+      "title": "Quartz",
+      "sku": "TVM566267",
+      "description": "A small but fine example of Cornish quartz with lots of sharp crystals crammed together on a flat matrix.\r\n\r\nThe sides of the crystals are slightly uneven whilst the crystal terminations are smooth, also small brassy pyrite is attached.\r\n\r\nWith a Mineral World label.\r\n\r\n&nbsp;\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-25/001W01_0.jpg",
+      "minerals": [
+        "Quartz"
+      ],
+      "locality": "Wheal Jane, Kea",
+      "locality_full": "Wheal Jane, Kea, Cornwall, England, UK"
+    },
+    {
+      "nid": 724052,
+      "title": "Siderite & Quartz",
+      "sku": "TVM569228",
+      "description": "A fine assemblage of flat faced platey crystals of siderite in fine stacked formation with nice detailed zoning deep into the faces.\r\n\r\nA single quartz crystal protrudes from the centre.\r\n\r\nA very rare Cornish piece, reported to be from a single pocket collected in 1820.\r\n\r\nA good sized specimen with nice crystals present, albeit could be cleaned further.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2016-12-14/002W04.jpg",
+      "minerals": [
+        "Siderite",
+        "Quartz"
+      ],
+      "locality": "Wheal Maudlin, Lanlivery",
+      "locality_full": "Wheal Maudlin, Lanlivery, Cornwall, England, UK"
+    },
+    {
+      "nid": 732381,
+      "title": "Cassiterite",
+      "sku": "TVM571892",
+      "description": "Well crystallised specimen of&nbsp; deep brown cassiterite partly immersed in quartz with ?topaz.\r\n\r\nVery old piece with no label makes it very hard to locate, St Agnes would be a reasonable suggestion..\r\n\r\nSome slight wear - still quite a good \"Cornish tin.\"\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-01-02/003T02.jpg",
+      "minerals": [
+        "Cassiterite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 743655,
+      "title": "Amethyst",
+      "sku": "TVM575908",
+      "description": "A granite backed vug of paler rugged crystals of amethyst.\r\n\r\nThe pocket is pinched with crystals contacted around the edges.\r\n\r\nFair locality Cornish amethyst,\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-01-24/003T02_3.jpg",
+      "minerals": [
+        "Amethyst"
+      ],
+      "locality": "Gunheath Pit, St Austell",
+      "locality_full": "Gunheath Pit, St Austell, Cornwall, England, UK"
+    },
+    {
+      "nid": 743706,
+      "title": "Cerussite",
+      "sku": "TVM575951",
+      "description": "A cruddy black limonitic matrix has criss cross formations of fine crystals of white grey cerussite across folds within.\r\n\r\nNot a bad representative of this classic Cornish locality.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-01-24/005T_0.jpg",
+      "minerals": [
+        "Cerussite"
+      ],
+      "locality": "Wheal Penrose, Porthleven",
+      "locality_full": "Wheal Penrose, Porthleven, Cornwall, England, UK"
+    },
+    {
+      "nid": 759405,
+      "title": "Chalcopyrite & Quartz",
+      "sku": "TVM580980",
+      "description": "Well crystallised and isolated chalcopyrite crystals on a milky quartz drusy. The latter lies over the typical grey dolomite matrix (hence the name of the locality). Chalcopyrites are in very good conditions and appear fresh.\r\n\r\nA very good Cornish miniature!\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-02-24/001chalcopyrqtz01.jpg",
+      "minerals": [
+        "Chalcopyrite",
+        "Quartz"
+      ],
+      "locality": "Greystones Quarry, Lezant",
+      "locality_full": "Greystones Quarry, Lezant, Cornwall, England, UK"
+    },
+    {
+      "nid": 762140,
+      "title": "Francolite",
+      "sku": "TVM581750",
+      "description": "A Cornish classic: francolite&nbsp;from Geevor mine. The&nbsp;specimen is a great miniature consisting of gemmy hexagonal brown prisms of francolite covering most of the host matrix. Crystals are very lustrous and well formed. As they are mostly scattered individuals, they would make great photographic subjects.&nbsp;Despite some minor bruises, the whole specimen is in great conditions.\r\n\r\nFrancolite is the synonym for&nbsp;carbonate-rich fluorapatite.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-03-01/001apatite_cornw01.jpg",
+      "minerals": [
+        "Francolite"
+      ],
+      "locality": "Geevor Mine",
+      "locality_full": "Geevor Mine, Cornwall, England, UK"
+    },
+    {
+      "nid": 762198,
+      "title": "Chalcopyrite Quartz & Sphalerite",
+      "sku": "TVM581796",
+      "description": "A sizeable chalcopyrite crystal with the typical iridescent taint, associated to minor black sphalerite and white quartz. On the main display side, growing patterns can be observed. Quite large for the locality, it displays good luster. One of the sphalerite crystals is in good shape, while all the others are evidently damaged.\r\n\r\nVery interesting Cornish specimen, and with important feedback: Ex Richard Barstow stock (green label), Ex Cedric Rogers!!&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-03-01/001chalcopyr01.jpg",
+      "minerals": [
+        "Chalcopyrite",
+        "Quartz",
+        "Sphalerite"
+      ],
+      "locality": "Trevaunance Mine, St Agnes",
+      "locality_full": "Trevaunance Mine, St Agnes, Cornwall, England, UK"
+    },
+    {
+      "nid": 763094,
+      "title": "Ludlamite",
+      "sku": "TVM582101",
+      "description": "Small but rather elegant vug of ludlamite within a matrix of compact, coarsely crystallized quartz, siderite and aragonite matrix. Although the bigger crystals are a few millimiters across and rather thick, they are incomplete and embedded in the matrix.\r\nThe highlight of the specimen is given by the vugged crystal sprays, which&nbsp;have taints from brown to apple green and appear mostly in good conditions, as protected.&nbsp;\r\n\r\nEx Pearl Freeman collection, the label reports 'Trevor Wolloxall' (swapped?).\r\n\r\n\r\nA Cornish classic, nowadays quite rare and sough",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-03-03/001ludlam_cornw05.jpg",
+      "minerals": [
+        "Ludlamite"
+      ],
+      "locality": "Wheal Jane, Kea",
+      "locality_full": "Wheal Jane, Kea, Cornwall, England, UK"
+    },
+    {
+      "nid": 763504,
+      "title": "Chalcedony",
+      "sku": "TVM582280",
+      "description": "A specimen of chalcedony from this classic Cornish locality. Chalcedony forms curved botroids and twisted tubes on a quartz matrix. As the interface between quartz and chalcedony is yellowish, this gives the chalcedony a yellow/pale brown appearance.\r\n\r\nSolid and quite representative.\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-03-04/001chalcedony_UK05.jpg",
+      "minerals": [
+        "Chalcedony"
+      ],
+      "locality": "Wheal Alfred, Phillack",
+      "locality_full": "Wheal Alfred, Phillack, Cornwall, England, UK"
+    },
+    {
+      "nid": 764260,
+      "title": "Chalcosiderite",
+      "sku": "TVM582540",
+      "description": "Rich group of deep green chalcosiderite crystals covering a broad vug in the quartz gossan matrix. Great display and good quality.&nbsp;\r\n\r\nA Cornish classic.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-03-06/001chalcosiderite05.jpg",
+      "minerals": [
+        "Chalcosiderite"
+      ],
+      "locality": "Phoenix United Mine, Minions, Linkinhorne",
+      "locality_full": "Phoenix United Mine, Minions, Linkinhorne, Cornwall, England, UK"
+    },
+    {
+      "nid": 780535,
+      "title": "Almandine",
+      "sku": "TVM588275",
+      "description": "A specimen of greenish chlorite schist matrix sports a very well shapen deep red brown almandine crystal 12mm across. There are a few other negative crystal impressions in the matrix.\r\n\r\nClassic Cornish specimen and by repute very old - this is from a very old collection but with no label.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-09/002T02_0.jpg",
+      "minerals": [
+        "Almandine"
+      ],
+      "locality": "Chycornish Carn, Botallack, St Just",
+      "locality_full": "Chycornish Carn, Botallack, St Just, Cornwall, England, UK"
+    },
+    {
+      "nid": 780540,
+      "title": "Cassiterite",
+      "sku": "TVM588276",
+      "description": "A nice solid specimen of Cornish tin comprising myriad bright and lustrous needle termination crystals lining vugs in massive cassiterite matrix.\r\n\r\nThe cassiterite appears as sharp bright crystals, and excellent specimen of this habit, from a very old collection without label - similar old specimens with this habit hail from the Camborne Redruth area.\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-09/005T03.jpg",
+      "minerals": [
+        "Cassiterite"
+      ],
+      "locality": "Camborne",
+      "locality_full": "Camborne, Cornwall, England, UK"
+    },
+    {
+      "nid": 781046,
+      "title": "Psilomelane",
+      "sku": "TVM588336",
+      "description": "Predominantly black massive manganese oxide with some small cavities revealing a botryoidal habit. Running through in veins and small patches is an off-white opal like material.&nbsp;\r\n\r\nFrom a very old collection of Cornish pieces, the precise location is not given but it is likekly to be from the Royal Restormel Iron Mine where both species are recorded.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-10/001T03.jpg",
+      "minerals": [
+        "Psilomelane"
+      ],
+      "locality": "Royal Restormel Mine, Lostwithiel",
+      "locality_full": "Royal Restormel Mine, Lostwithiel, Cornwall, England, UK"
+    },
+    {
+      "nid": 781063,
+      "title": "Cassiterite",
+      "sku": "TVM588349",
+      "description": "One face of a piece of slate-like matrix has crystals of bright deep brown untwinned cassiterite crystals with a little stubby quartz and silver green mica.\r\n\r\nA beautiful little Cornish \"tin.\"\r\n\r\nFrom a very old collection without labels, St Agnes area is a likely locality.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-10/004T.jpg",
+      "minerals": [
+        "Cassiterite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 784836,
+      "title": "Hemimorphite",
+      "sku": "TVM589539",
+      "description": "A good coverage of colourless hemimorphite fans cross the display face of this speicmen. In addition there are a few milky white quartz crystals.\r\n\r\nCome with an EM Jems Label, St Ives, Cornwall.\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-18/002ace3w03.jpg",
+      "minerals": [
+        "Hemimorphite"
+      ],
+      "locality": "Greystones Quarry, Lezant",
+      "locality_full": "Greystones Quarry, Lezant, Cornwall, England, UK"
+    },
+    {
+      "nid": 794554,
+      "title": "Quartz",
+      "sku": "TVM592926",
+      "description": "A small but fine example of Cornish quartz with lots of sharp crystals spraying out from the centre of the display.\r\n\r\nThe sides of the crystals are slightly uneven whilst the crystal terminations are smooth, also some minor marcasite is attached.\r\n\r\nR W Barstow green label\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-05-08/006w.jpg",
+      "minerals": [
+        "Quartz"
+      ],
+      "locality": "Wheal Jane, Kea",
+      "locality_full": "Wheal Jane, Kea, Cornwall, England, UK"
+    },
+    {
+      "nid": 815339,
+      "title": "Amethyst",
+      "sku": "TVM599750",
+      "description": "A pocket portion of quartz crystals with strongly coloured amethyst crystals into the centre.\r\n\r\nGood locality Cornish amethyst,\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-06-25/002T02_0.jpg",
+      "minerals": [
+        "Amethyst"
+      ],
+      "locality": "Dolcoath Mine, Camborne",
+      "locality_full": "Dolcoath Mine, Camborne, Cornwall, England, UK"
+    },
+    {
+      "nid": 840141,
+      "title": "Albite",
+      "sku": "TVM607976",
+      "description": "Lots of blocky lustrous partially transparent crystals of albite clinging to a shard of&nbsp;matrix.\r\n\r\nGood specimen from this spectacular locality on the North Cornwall coast. With a Richard Tayler label.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-08-17/Filename00201_5.jpg",
+      "minerals": [
+        "Albite"
+      ],
+      "locality": "Lanterdan Quarry, Tintagel",
+      "locality_full": "Lanterdan Quarry, Tintagel, Cornwall, England, UK"
+    },
+    {
+      "nid": 841666,
+      "title": "Rutile",
+      "sku": "TVM608542",
+      "description": "A matrix of weathered/broken crystals of albite and quartz with lattice crystals of rutile exposed at various surfaces.\r\n\r\nFair locality specimen from this spectacular locality on the North Cornwall coast.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-08-21/002T02_1.jpg",
+      "minerals": [
+        "Rutile"
+      ],
+      "locality": "Lanterdan Quarry, Tintagel",
+      "locality_full": "Lanterdan Quarry, Tintagel, Cornwall, England, UK"
+    },
+    {
+      "nid": 870004,
+      "title": "Cerussite",
+      "sku": "TVM618327",
+      "description": "A blackish quartz epimorph matrix with a central group of fine crystals of white grey cerussite protected in a depression.\r\n\r\nNot a bad representative of this classic Cornish locality.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-10-19/002T01_5.jpg",
+      "minerals": [
+        "Cerussite"
+      ],
+      "locality": "Pentire Glaze Mine, St Minver",
+      "locality_full": "Pentire Glaze Mine, St Minver, Cornwall, England, UK"
+    },
+    {
+      "nid": 874484,
+      "title": "Blister Copper Psm Chalcocite",
+      "sku": "TVM619712",
+      "description": "Straw-like formations of chalcocite heavily covered in blister copper (a variety of chalcopyrite) all with a heavy purple blue green iridescence.\r\n\r\nI am not sure if it has been decided how the chalcocite obtained its habit, but it looks a lot like a replacement of copper crystals.\r\n\r\nSome broken points reveal bright metallic concoidally fractured chalcocite within.\r\n\r\nNice example evocative of Cornwall (and Judkins Quarry).\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-10-29/001T01.jpg",
+      "minerals": [
+        "Blister Copper",
+        "Chalcocite"
+      ],
+      "locality": "Daye Iron Mine, Tieshan, Huangshi Prefectature",
+      "locality_full": "Daye Iron Mine, Tieshan, Huangshi Prefectature, Cornwall, England, UK"
+    },
+    {
+      "nid": 875318,
+      "title": "Pyromorphite",
+      "sku": "TVM619989",
+      "description": "A dense specimen of galena rich gossan and quartz with face covered with rich velvety green crusts of pale green pyromorphite.\r\n\r\nIn places the crust has broken leaving the matrix showing through.\r\n\r\nCrystals are small, but excellent when viewed under magnification.\r\n\r\nGood Cornish locality pyromorphite, also with a Kevin Corrie label.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-10-31/003T02.jpg",
+      "minerals": [
+        "Pyromorphite"
+      ],
+      "locality": "Trevinnick Mine, St Kew",
+      "locality_full": "Trevinnick Mine, St Kew, Cornwall, England, UK"
+    },
+    {
+      "nid": 901285,
+      "title": "Chalcosiderite",
+      "sku": "TVM629354",
+      "description": "A vug in matrix lined with myriad deep green chalcosiderite crystals. Great lustre and beautifully crystallised throughout.&nbsp;\r\n\r\nA Cornish classic with a plethora of old labels\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-12-20/002T02_7.jpg",
+      "minerals": [
+        "Chalcosiderite"
+      ],
+      "locality": "Wheal Phoenix, Linkinhorne",
+      "locality_full": "Wheal Phoenix, Linkinhorne, Cornwall, England, UK"
+    },
+    {
+      "nid": 905187,
+      "title": "Chalcotrichite",
+      "sku": "TVM630459",
+      "description": "A chunk of quartz matrix with some faint red areas of chalcotrichite and a little oxidised copper.\r\n\r\nOnly labelled as being Cornish by Alex Franz.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2017-12-29/Filename00204_2.jpg",
+      "minerals": [
+        "Chalcotrichite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 906601,
+      "title": "Scheelite",
+      "sku": "TVM630899",
+      "description": "Beige coloured crystalline scheelite, a aggregates within a white quartz matrix, labelled as from&nbsp;Levant Mine, Pendeen, Cornwall.\r\n\r\nStrong blue-white fluorescencein short wave UV.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2018-01-01/002T02_3.jpg",
+      "minerals": [
+        "Scheelite"
+      ],
+      "locality": "Levant Mine, Pendeen",
+      "locality_full": "Levant Mine, Pendeen, Cornwall, England, UK"
+    },
+    {
+      "nid": 909458,
+      "title": "Rutile",
+      "sku": "TVM631984",
+      "description": "A matrix of broken quartz and chlorite with and area of dense lattice crystals of rutile exposed at the surface.\r\n\r\nGood locality specimen from this cliffside locality on the North Cornwall coast.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2018-01-07/002T02_0.jpg",
+      "minerals": [
+        "Rutile"
+      ],
+      "locality": "Trebarwith Strand",
+      "locality_full": "Trebarwith Strand, Cornwall, England, UK"
+    },
+    {
+      "nid": 909957,
+      "title": "Blister Copper Psm Chalcocite",
+      "sku": "TVM632176",
+      "description": "Straw-like formations of chalcocite heavily covered in blister copper (a variety of chalcopyrite) all with a heavy purple blue green iridescence.\r\n\r\nI am not sure if it has been decided how the chalcocite obtained its habit, but it looks a lot like a replacement of copper crystals.\r\n\r\nSome broken points reveal bright metallic concoidally fractured chalcocite within.\r\n\r\nNice example evocative of Cornwall (and Judkins Quarry).\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2018-01-08/002T04_1.jpg",
+      "minerals": [
+        "Blister Copper",
+        "Chalcocite"
+      ],
+      "locality": "Daye Iron Mine, Tieshan, Huangshi Prefectature",
+      "locality_full": "Daye Iron Mine, Tieshan, Huangshi Prefectature, Cornwall, England, UK"
+    },
+    {
+      "nid": 970072,
+      "title": "Pyromorphite",
+      "sku": "TVM652024",
+      "description": "A craggy quartz rich gossan is covered with rich velvety green masses of deep green pyromorphite to considerable depth in a concave array.\r\n\r\nThe crystal density is very heavy.\r\n\r\nThough some breakages the crystals are excellent.\r\n\r\nSuperb Cornish locality pyromorphite.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2018-05-02/001aw01_clipped_rev_1_0.jpeg",
+      "minerals": [
+        "Pyromorphite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 1009302,
+      "title": "Amethyst",
+      "sku": "TVM665298",
+      "description": "Fairly large, pale purple amethyst crystals with slight 'artichoke' habit to the individual points. A few contacts to the tips and there is a slight wobble to one crystal.\r\n\r\n\r\nFair locality Cornish amethyst.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2018-07-26/000001T03.jpg",
+      "minerals": [
+        "Amethyst"
+      ],
+      "locality": "Gunheath Pit, St Austell",
+      "locality_full": "Gunheath Pit, St Austell, Cornwall, England, UK"
+    },
+    {
+      "nid": 1009695,
+      "title": "Calcite",
+      "sku": "TVM665433",
+      "description": "An specimen from the lesser seen West of England Quarry on the Lizard in Cornwall. Stacked masses of of stained pinkish calcite crystals cover two sides of the specimen. Some extraction damage to the piece but the main areas of intrest are in pretty good condition.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2018-07-27/00000101_2.jpg",
+      "minerals": [
+        "Calcite"
+      ],
+      "locality": "West Of England Quarry, Lizard Peninsula",
+      "locality_full": "West Of England Quarry, Lizard Peninsula, Cornwall, England, UK"
+    },
+    {
+      "nid": 1019874,
+      "title": "Aragonite",
+      "sku": "TVM668859",
+      "description": "A small but choice specimen of yellowish green acicular aragonite coating a brecciated matrix.\r\n\r\nCatalogued as Allophane - New East Wheel Russel (Devon), very old pasted label denotes \"Cornwall\" and this is aragonite not allophane.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2018-08-19/002T03_1.jpg",
+      "minerals": [
+        "Aragonite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 1069914,
+      "title": "Cuprite",
+      "sku": "TVM687418",
+      "description": "A quartz sulphide matrix is host to dozens of cuprite crystals in a dull purple octahedral habit front and back.\r\n\r\nSome damage to edges but the main vugs show some excellent crystallisation.\r\n\r\nMost of the sulphide present appears to be arsenopyrite.\r\n\r\nLovely old Cornish piece.\r\n\r\nThe back face is shown in the last 4 photos.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2018-12-03/004T02.jpg",
+      "minerals": [
+        "Cuprite"
+      ],
+      "locality": "Poldory Mine, St Day, Gwennap",
+      "locality_full": "Poldory Mine, St Day, Gwennap, Cornwall, England, UK"
+    },
+    {
+      "nid": 1074356,
+      "title": "Cassiterite",
+      "sku": "TVM688930",
+      "description": "Nice lusterous cassiterite crystals in a druse to 2mm across on the face of a quartz/killas matrix.\r\n\r\nOnly given as being Cornish.\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2018-12-13/00000104_2.jpg",
+      "minerals": [
+        "Cassiterite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 1090350,
+      "title": "Sphalerite Fluorite & Quartz",
+      "sku": "TVM693366",
+      "description": "A small but sharp little specimen of isolated black sphalerite crystals on top of small mica with small mauve fluorite and some (broken) fingers of quartz.\r\n\r\nThe specimen is catalogued as ex \"Paris School of Mines\" - it has no labels but has a rounded very old catalogue number pasted.\r\n\r\nGiven as only as Cornwall, still very nice old specimen.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-01-10/001w02_2.jpg",
+      "minerals": [
+        "Sphalerite",
+        "Fluorite",
+        "Quartz"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 1118627,
+      "title": "Native Copper",
+      "sku": "TVM704738",
+      "description": "A dense mass of bright crystalline native copper in a mass with cuprite and sugary quartz and greenish chlorite. To one side there are clumps of velvety blue green crystals over a greenish substrate - label suggests possibly langite.\r\n\r\nLabel also says acquired from collection of City Museum in Sheffield.\r\n\r\nNice old Cornish copper.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-02-21/001w01_3.jpg",
+      "minerals": [
+        "Copper"
+      ],
+      "locality": "Dolcoath Mine, Camborne",
+      "locality_full": "Dolcoath Mine, Camborne, Cornwall, England, UK"
+    },
+    {
+      "nid": 1136934,
+      "title": "Hematite On Amethyst",
+      "sku": "TVM711830",
+      "description": "&nbsp;A slightly pink granite matrix has a layer of amethyst on the top and over this is a reddish botryoidal layer of hematite.\r\n\r\n&nbsp;Typical specimen from this classic Cornish locality with an interesting provenance have come back to the UK via Namibia!\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-03-28/001T02_0.jpg",
+      "minerals": [
+        "Hematite",
+        "Amethyst"
+      ],
+      "locality": "Shallow Water Mine, Blisland, Bodmin Moor",
+      "locality_full": "Shallow Water Mine, Blisland, Bodmin Moor, Cornwall, England, UK"
+    },
+    {
+      "nid": 1137002,
+      "title": "Cuprite Psm Native Copper",
+      "sku": "TVM711898",
+      "description": "A flat sulphide matrix is host to dozens of sharp cuprite crystals with a matt metallic lustre and&nbsp;purpleish octahedral habit. In some places the cuprite forms floating strings with bright areas of copper showing from within.\r\n\r\nLovely Cornish piece.\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-03-29/00000300102.jpg",
+      "minerals": [
+        "Cuprite",
+        "Copper"
+      ],
+      "locality": "Tresavean Mine, Redruth",
+      "locality_full": "Tresavean Mine, Redruth, Cornwall, England, UK"
+    },
+    {
+      "nid": 1156626,
+      "title": "Millerite",
+      "sku": "TVM718590",
+      "description": "A thin shard of matrix&nbsp;showing a nice spray&nbsp;of millerite crystals from this well know Cornish locality.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-05-09/0100103_17.jpg",
+      "minerals": [
+        "Millerite"
+      ],
+      "locality": "Greystones Quarry, Lezant",
+      "locality_full": "Greystones Quarry, Lezant, Cornwall, England, UK"
+    },
+    {
+      "nid": 1171012,
+      "title": "Olivenite",
+      "sku": "TVM723688",
+      "description": "Classic Cornish example of this arsenate mineral, featuring several excellent terminated crystals formed within quartz vugs.\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-06-14/001wide04_15.jpg",
+      "minerals": [
+        "Olivenite"
+      ],
+      "locality": "Wheal Gorland, St Day",
+      "locality_full": "Wheal Gorland, St Day, Cornwall, England, UK"
+    },
+    {
+      "nid": 1199035,
+      "title": "Becquerelite",
+      "sku": "TVM733262",
+      "description": "An excellent example of&nbsp;becquerelite from Cornwall with bright&nbsp;yellow swathes of&nbsp;electric yellow radiating&nbsp;crystals on both sides of the matrix. The main display side has a good coverage of small sprays whilst the reverse is contained to the small vugs.\r\n\r\nRadioactive. Will be shipped on its own with insurance.\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/1/2019-08-16/001wide04_8.jpg",
+      "minerals": [
+        "Becquerelite"
+      ],
+      "locality": "South Crofty Mine, Pool, Carn Brea",
+      "locality_full": "South Crofty Mine, Pool, Carn Brea, Cornwall, England, UK"
+    },
+    {
+      "nid": 1204317,
+      "title": "Blister Copper With Bornite",
+      "sku": "TVM735119",
+      "description": "Straw-like formations of bornite heavily covered in blister copper (a variety of chalcopyrite) all with a heavy purple blue green iridescence.\r\n\r\nI am not sure if it has been decided how the bornite obtained its habit, but it looks a lot like a replacement of copper crystals.\r\n\r\nNice example evocative of Cornwall.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/1/2019-08-28/001wide01_34.jpg",
+      "minerals": [
+        "Blister Copper",
+        "Bornite"
+      ],
+      "locality": "Daye Iron Mine, Tieshan, Huangshi Prefectature",
+      "locality_full": "Daye Iron Mine, Tieshan, Huangshi Prefectature, Cornwall, England, UK"
+    },
+    {
+      "nid": 1235328,
+      "title": "Cornwallite",
+      "sku": "TVM746813",
+      "description": "Pockets in quartz/gossan matrix filled with abundant areas of quite good coverage green crystalline mineral identified as cornwallite.\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-10-31/002T02.jpg",
+      "minerals": [
+        "Cornwallite"
+      ],
+      "locality": "Potts Gill, Caldbeck",
+      "locality_full": "Potts Gill, Caldbeck, Cornwall, England, UK"
+    },
+    {
+      "nid": 1252943,
+      "title": "Olivenite",
+      "sku": "TVM753281",
+      "description": "A pocketed&nbsp;quartz matrix is lined with quite stocky olivenite crystals and traces of cornwallite.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-12-06/001wide05_6.jpg",
+      "minerals": [
+        "Olivenite"
+      ],
+      "locality": "Wheal Unity, Gwennap",
+      "locality_full": "Wheal Unity, Gwennap, Cornwall, England, UK"
+    },
+    {
+      "nid": 1255942,
+      "title": "Cassiterite",
+      "sku": "TVM754461",
+      "description": "A large specimen of solid cassiterite with tiny pockets of gemmy crystals formed with ingrown quartz.\r\n\r\nA good amount of Cornish tin included!\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-12-11/002T_0.jpg",
+      "minerals": [
+        "Cassiterite"
+      ],
+      "locality": "Wheal Pendarves, Troon",
+      "locality_full": "Wheal Pendarves, Troon, Cornwall, England, UK"
+    },
+    {
+      "nid": 1258643,
+      "title": "Bournonite & Quartz Psm Baryte",
+      "sku": "TVM755579",
+      "description": "A flat face of matrix is covered with small compartments with walls of white quartz replacing baryte. Developed within are isolated \"cogwheel\" crystals of bournonite.\r\n\r\nThe largest crystal does show some contact/abbrasion at its most exposed points..\r\n\r\nGood reference specimen of a Cornish classic.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-12-16/001w04_2.jpg",
+      "minerals": [
+        "Bournonite",
+        "Quartz",
+        "Baryte"
+      ],
+      "locality": "Herodsfoot Mine, Lanreath",
+      "locality_full": "Herodsfoot Mine, Lanreath, Cornwall, England, UK"
+    },
+    {
+      "nid": 1259527,
+      "title": "Chalcosiderite",
+      "sku": "TVM755808",
+      "description": "Rich group of deep green chalcosiderite crystals covering a broad vug in the quartz gossan matrix. Great display and good quality.&nbsp;\r\n\r\nA Cornish classic.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2019-12-18/001chalcosiderite04.jpg",
+      "minerals": [
+        "Chalcosiderite"
+      ],
+      "locality": "Phoenix United Mine, Minions, Linkinhorne",
+      "locality_full": "Phoenix United Mine, Minions, Linkinhorne, Cornwall, England, UK"
+    },
+    {
+      "nid": 1268534,
+      "title": "Quartz With Hematite",
+      "sku": "TVM758558",
+      "description": "A nice Cornish quartz featuring one main with subsidiary crystals each having a sceptre like regrowth to the termination, the display side showing a coating of hematite which the regrowth has partially covered, dispersing into small equant crystals\r\n\r\n&nbsp;\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-01-07/002T01.jpg",
+      "minerals": [
+        "Quartz",
+        "Hematite"
+      ],
+      "locality": "Wheal Prosper, Trevarthian Downs, Marazion",
+      "locality_full": "Wheal Prosper, Trevarthian Downs, Marazion, Cornwall, England, UK"
+    },
+    {
+      "nid": 1322675,
+      "title": "Quartz Psm Fluorite",
+      "sku": "TVM777952",
+      "description": "A matrix of banded agate-like blue grey chalcedony hosts a complex mass of whitish sharp pseudomorphs of fluorite.\r\n\r\nThe fluorite has been completely replaced (not always the case) and the resulting forms sharp and true to the original mineral.\r\n\r\n\"Classic\" Cornish item.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-05-01/00001wide04.jpg",
+      "minerals": [
+        "Quartz",
+        "Fluorite"
+      ],
+      "locality": "Wheal Mary Ann, Menheniot",
+      "locality_full": "Wheal Mary Ann, Menheniot, Cornwall, England, UK"
+    },
+    {
+      "nid": 1331477,
+      "title": "Topaz",
+      "sku": "TVM781106",
+      "description": "Dozens of roughly terminated crystals/sections of clear to whitish topaz with a pale blue hue cover a matrix of granite with lesser smoky quartz and fragments of altered cassiterite.\r\n\r\nGreat specimen of Cornish topaz, one or two of the crystals have tourmaline included.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-05-18/004T.jpg",
+      "minerals": [
+        "Topaz"
+      ],
+      "locality": "Cligga Head, Perranporth",
+      "locality_full": "Cligga Head, Perranporth, Cornwall, England, UK"
+    },
+    {
+      "nid": 1332756,
+      "title": "Cornwallite & Olivenite",
+      "sku": "TVM781488",
+      "description": "A pocketted matrix of quartz fragmets cemented with abundant secondary minerals, mostly green identified as cornwallite, within the pockets are fairly abundant groups of curved olivenite.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-05-21/002T03_0.jpg",
+      "minerals": [
+        "Cornwallite",
+        "Olivenite"
+      ],
+      "locality": "Wheal Gorland, St Day",
+      "locality_full": "Wheal Gorland, St Day, Cornwall, England, UK"
+    },
+    {
+      "nid": 1332757,
+      "title": "Cassiterite & Muscovite",
+      "sku": "TVM781489",
+      "description": "Fine largish isolated cassiterite crystals set within a shallow crust of densely packed crystals of muscovite on a matrix of the same with quartz.\r\n\r\nA beautiful little Cornish \"tin.\"\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-05-21/002T02.jpg",
+      "minerals": [
+        "Cassiterite",
+        "Muscovite"
+      ],
+      "locality": "St Agnes",
+      "locality_full": "St Agnes, Cornwall, England, UK"
+    },
+    {
+      "nid": 1352248,
+      "title": "Olivenite",
+      "sku": "TVM788292",
+      "description": "Small but classic Cornish example rich in this arsenate mineral, featuring several excellent terminated crystals formed within vugs across across a brecciated quartz matrix.\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-06-30/001w01_3.jpg",
+      "minerals": [
+        "Olivenite"
+      ],
+      "locality": "Wheal Gorland, St Day",
+      "locality_full": "Wheal Gorland, St Day, Cornwall, England, UK"
+    },
+    {
+      "nid": 1354068,
+      "title": "Liskeardite",
+      "sku": "TVM788780",
+      "description": "Plenty of whispy white of rare liskeardite (bettertonite etc) lining cavities from this well-known Cornish mine.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-07-03/002T01_3.jpg",
+      "minerals": [
+        "Liskeardite"
+      ],
+      "locality": "Penberthy Croft Mine, St Hilary",
+      "locality_full": "Penberthy Croft Mine, St Hilary, Cornwall, England, UK"
+    },
+    {
+      "nid": 1408077,
+      "title": "Quartz",
+      "sku": "TVM807066",
+      "description": "Water clear quartz in a group with larger crystals with smaller crystals spurred off, plus a little albite.\r\n\r\nAttractive miniature from a classic Cornish location renowned for good quality quartz.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-10-28/001T01_0.jpg",
+      "minerals": [
+        "Quartz"
+      ],
+      "locality": "Lanterdan Quarry, Tintagel",
+      "locality_full": "Lanterdan Quarry, Tintagel, Cornwall, England, UK"
+    },
+    {
+      "nid": 1429600,
+      "title": "Native Copper",
+      "sku": "TVM815038",
+      "description": "An old specimen with label of sheet native copper and associated secondarys, labelled Cornwall.\r\n\r\nSome traces of etched calcite.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-12-04/001w03_0.jpg",
+      "minerals": [
+        "Copper"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 1432013,
+      "title": "Cornwallite & Bayldonite",
+      "sku": "TVM815849",
+      "description": "A rich development of vivid green layered botroidal cornwallite with minute acicular crystals exposed at edges over a gossan stained sulphide rich matrix. Within another compartment there is a similar formation of bayldonite with little blebs of cornwallite.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-12-14/001w02.jpg",
+      "minerals": [
+        "Cornwallite",
+        "Bayldonite"
+      ],
+      "locality": "Penberthy Croft Mine, St Hilary",
+      "locality_full": "Penberthy Croft Mine, St Hilary, Cornwall, England, UK"
+    },
+    {
+      "nid": 1432017,
+      "title": "Pigotite",
+      "sku": "TVM815853",
+      "description": "An old time specimen of resinous brown \"Pigotite\" with no matrix.\r\n\r\nPigotite is an organic, aluminum rich substance originally discovered on the walls of caves in Porth Leven, referenced on page 77 of JH Collins, a Handbook to the Mineralogy of Cornwall and Devon.\r\n\r\nCripps Cave is an established location.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2020-12-11/001w01_3.jpg",
+      "minerals": [
+        "Pigotite"
+      ],
+      "locality": "Cripp's Cove, St Levan",
+      "locality_full": "Cripp's Cove, St Levan, Cornwall, England, UK"
+    },
+    {
+      "nid": 1702307,
+      "title": "Galena & Sphalerite",
+      "sku": "TVM908995",
+      "description": "The relief to this specimen is provided by large sphalerite crystals richly over grown with sparkling tiny bright cubic crystals of galena, some aligned.\r\n\r\nLabelled as \"Cornwall\"; locality is uncertain, the sphalerite is greenish indicating iron deficient.\r\n\r\nex Dr. T.B.Wilson specimen. circa 1850-60 - label image in the \"Labels\" tab.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2022-05-04/01w01.jpg",
+      "minerals": [
+        "Galena",
+        "Sphalerite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 1788715,
+      "title": "Daphnite",
+      "sku": "TVM939230",
+      "description": "A mass of deep green black crystals of daphnite with included pyrite and chalcopyrite crystals broken at the edges, in quartz.\r\n\r\nLots of closely packed crystals of this variety of pyrochlore indigenous to this part of Cornwall.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2022-11-02/C18C6714-49EE-4D5F-B28F-66CC532425D6.jpg",
+      "minerals": [
+        "Daphnite"
+      ],
+      "locality": "South Caradon Mine, St Cleer",
+      "locality_full": "South Caradon Mine, St Cleer, Cornwall, England, UK"
+    },
+    {
+      "nid": 1810073,
+      "title": "Chalcophyllite",
+      "sku": "TVM947112",
+      "description": "An elongated gossan stained quartz matrix has one corner vug richly filled with lustrous gemmy plate-like hexagonal crystals of chalcophyllite to 4mm.\r\n\r\nA very rich pocket and with a little alteration to chrysocolla, a very bright gemmy green colour, otherwise other crystals present all over.\r\n\r\nRich and rare Cornish classic.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-12/7D40552F-A014-4F63-9488-A86380327904.jpg",
+      "minerals": [
+        "Chalcophyllite"
+      ],
+      "locality": "Wheal Gorland, St Day",
+      "locality_full": "Wheal Gorland, St Day, Cornwall, England, UK"
+    },
+    {
+      "nid": 1810627,
+      "title": "Cuprite & Native Copper",
+      "sku": "TVM947303",
+      "description": "Handsized and classic association of native copper attached and sharp octahedrons of plum to red coloured cuprite to a few mm with small amounts of quartz.\r\n\r\nWith Shackleton label pasted and other from Ralph Sutcliffe - see label tab.\r\n\r\nSuper Cornish combination.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-13/01T.jpg",
+      "minerals": [
+        "Cuprite",
+        "Copper"
+      ],
+      "locality": "Wheal Gorland, St Day",
+      "locality_full": "Wheal Gorland, St Day, Cornwall, England, UK"
+    },
+    {
+      "nid": 1810630,
+      "title": "Cassiterite",
+      "sku": "TVM947305",
+      "description": "A dense chlorite bearing matrix with face rich throughout with needle-like brown sparkling crystals of cassiterite known locally as \"sparable tin,\" this is a very good example.\r\n\r\nThe collection label is Cornwall, this habit and the specimen closely match Dolcoath, this piece is likely to be old.\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-13/02T.jpg",
+      "minerals": [
+        "Cassiterite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 1812359,
+      "title": "Native Copper & Cuprite",
+      "sku": "TVM947864",
+      "description": "A fine combination specimen of broken quartz cuprite and native copper grown together in a mass.\r\n\r\nThe crystallisation of the copper and cuprite is super with abundant sharp octahedrons of cuprite within.\r\n\r\nA lovely old and unfortunately unlocated Cornish specimen.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-16/C9F76E96-834E-4653-9C21-7F8F71F038D5.jpg",
+      "minerals": [
+        "Copper",
+        "Cuprite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    },
+    {
+      "nid": 1812576,
+      "title": "Jamesonite",
+      "sku": "TVM948081",
+      "description": "A mass of crystalline jamesonite attached to an edge of quartz matrix. Visible on both sides, duller to the back.\r\n\r\nRich in jamesonite from this Cornish locality.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-16/6DEF2074-2226-4B28-96E6-1C5A962B3574_0.jpg",
+      "minerals": [
+        "Jamesonite"
+      ],
+      "locality": "Wheal Boys, Port Isaac,  St Endellion",
+      "locality_full": "Wheal Boys, Port Isaac,  St Endellion, Cornwall, England, UK"
+    },
+    {
+      "nid": 1821296,
+      "title": "Turquoise",
+      "sku": "TVM950812",
+      "description": "A small specimen of Cornish turquoise abundant in a matrix with quartz and kaolin.\r\n\r\n&nbsp;\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2023-01-04/5FD60D54-5F89-465E-8E3E-028362388CB6.jpg",
+      "minerals": [
+        "Turquoise"
+      ],
+      "locality": "Gunheath Pit, St Austell",
+      "locality_full": "Gunheath Pit, St Austell, Cornwall, England, UK"
+    },
+    {
+      "nid": 1829629,
+      "title": "Chalcopyrite & Quartz With Fluorite",
+      "sku": "TVM956018",
+      "description": "A fine assemblage of individual iridescent bronze chalcopyrite crystals spread over clear to white quartz matrix, with a few isolated gemmy fluorite crystals spread over.\r\n\r\nSome damage, broken quartz crystals and dings to fluorite.\r\n\r\nLabelled as Cornwall - see labels tab above.\r\n",
+      "image": "https://e-rocks.com/sites/erocks/files/item-images/756/2023-01-13/7A3FD4E6-0EB8-4D5C-82E4-01DEA8872B48.jpg",
+      "minerals": [
+        "Chalcopyrite",
+        "Quartz",
+        "Fluorite"
+      ],
+      "locality": "Cornwall",
+      "locality_full": "Cornwall, England, UK"
+    }
+  ]
+};
