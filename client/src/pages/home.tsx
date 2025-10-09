@@ -6,11 +6,14 @@ import { SearchFilters } from "@/components/search-filters";
 import { SpecimenCard } from "@/components/specimen-card";
 import { SpecimenModal } from "@/components/specimen-modal";
 import { EmptyState } from "@/components/empty-state";
+import { useFavorites } from "@/hooks/use-favorites";
 
 export default function Home() {
   const [searchTerm, setSearchTerm] = useState("");
   const [selectedMineralFilter, setSelectedMineralFilter] = useState("all");
   const [selectedSpecimen, setSelectedSpecimen] = useState<Specimen | null>(null);
+  const [showFavoritesOnly, setShowFavoritesOnly] = useState(false);
+  const { toggleFavorite, isFavorite, favoriteCount } = useFavorites();
 
   const allMinerals = useMemo(() => {
     const minerals = new Set<string>();
@@ -36,9 +39,12 @@ export default function Home() {
         selectedMineralFilter === "all" ||
         spec.minerals.includes(selectedMineralFilter);
 
-      return matchesSearch && matchesMineral;
+      const matchesFavorites =
+        !showFavoritesOnly || isFavorite(spec.nid);
+
+      return matchesSearch && matchesMineral && matchesFavorites;
     });
-  }, [searchTerm, selectedMineralFilter]);
+  }, [searchTerm, selectedMineralFilter, showFavoritesOnly, isFavorite]);
 
   const getMineralCount = (mineral: string) => {
     return CORNISH_DATA.specimens.filter((s) =>
@@ -49,13 +55,26 @@ export default function Home() {
   const clearFilters = () => {
     setSearchTerm("");
     setSelectedMineralFilter("all");
+    setShowFavoritesOnly(false);
+  };
+
+  const handleToggleFavorite = (nid: number, e?: React.MouseEvent) => {
+    if (e) {
+      e.stopPropagation();
+    }
+    toggleFavorite(nid);
   };
 
   return (
     <div className="min-h-screen transition-colors duration-300 bg-gradient-to-br from-background via-muted/30 to-background">
       <div className="h-1 bg-primary w-full fixed top-0 z-50" />
 
-      <Header specimenCount={CORNISH_DATA.specimens.length} />
+      <Header 
+        specimenCount={CORNISH_DATA.specimens.length}
+        favoriteCount={favoriteCount}
+        showFavoritesOnly={showFavoritesOnly}
+        onToggleFavorites={() => setShowFavoritesOnly(!showFavoritesOnly)}
+      />
 
       <SearchFilters
         searchTerm={searchTerm}
@@ -79,6 +98,8 @@ export default function Home() {
               key={specimen.nid}
               specimen={specimen}
               onClick={() => setSelectedSpecimen(specimen)}
+              isFavorite={isFavorite(specimen.nid)}
+              onToggleFavorite={(e) => handleToggleFavorite(specimen.nid, e)}
             />
           ))}
         </div>
@@ -90,6 +111,8 @@ export default function Home() {
         <SpecimenModal
           specimen={selectedSpecimen}
           onClose={() => setSelectedSpecimen(null)}
+          isFavorite={isFavorite(selectedSpecimen.nid)}
+          onToggleFavorite={() => handleToggleFavorite(selectedSpecimen.nid)}
         />
       )}
     </div>

@@ -1,4 +1,4 @@
-import { X, MapPin, Gem, ChevronRight } from "lucide-react";
+import { X, MapPin, Gem, ChevronRight, Heart } from "lucide-react";
 import { useEffect } from "react";
 import type { Specimen } from "@shared/schema";
 import { Button } from "@/components/ui/button";
@@ -7,9 +7,11 @@ import { Badge } from "@/components/ui/badge";
 interface SpecimenModalProps {
   specimen: Specimen;
   onClose: () => void;
+  isFavorite?: boolean;
+  onToggleFavorite?: () => void;
 }
 
-export function SpecimenModal({ specimen, onClose }: SpecimenModalProps) {
+export function SpecimenModal({ specimen, onClose, isFavorite, onToggleFavorite }: SpecimenModalProps) {
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -42,15 +44,31 @@ export function SpecimenModal({ specimen, onClose }: SpecimenModalProps) {
             <h2 id="modal-title" className="text-xl font-bold pr-4 text-card-foreground" data-testid="text-modal-title">
               {specimen.title}
             </h2>
-            <Button
-              onClick={onClose}
-              variant="ghost"
-              size="icon"
-              className="flex-shrink-0"
-              data-testid="button-close-modal"
-            >
-              <X size={24} />
-            </Button>
+            <div className="flex items-center gap-2">
+              {onToggleFavorite && (
+                <Button
+                  onClick={onToggleFavorite}
+                  variant="ghost"
+                  size="icon"
+                  className="flex-shrink-0"
+                  data-testid="button-modal-favorite"
+                >
+                  <Heart
+                    size={20}
+                    className={isFavorite ? "fill-primary text-primary" : "text-muted-foreground"}
+                  />
+                </Button>
+              )}
+              <Button
+                onClick={onClose}
+                variant="ghost"
+                size="icon"
+                className="flex-shrink-0"
+                data-testid="button-close-modal"
+              >
+                <X size={24} />
+              </Button>
+            </div>
           </div>
 
           <div className="aspect-video relative overflow-hidden bg-muted">

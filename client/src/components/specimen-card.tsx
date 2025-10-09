@@ -1,13 +1,16 @@
-import { MapPin } from "lucide-react";
+import { MapPin, Heart } from "lucide-react";
 import type { Specimen } from "@shared/schema";
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 
 interface SpecimenCardProps {
   specimen: Specimen;
   onClick: () => void;
+  isFavorite?: boolean;
+  onToggleFavorite?: (e: React.MouseEvent) => void;
 }
 
-export function SpecimenCard({ specimen, onClick }: SpecimenCardProps) {
+export function SpecimenCard({ specimen, onClick, isFavorite, onToggleFavorite }: SpecimenCardProps) {
   return (
     <div
       onClick={onClick}
@@ -16,6 +19,20 @@ export function SpecimenCard({ specimen, onClick }: SpecimenCardProps) {
     >
       <div className="rounded-lg overflow-visible h-full transition-all bg-card hover-elevate active-elevate-2">
         <div className="aspect-square relative overflow-hidden bg-muted">
+          {onToggleFavorite && (
+            <Button
+              size="icon"
+              variant="ghost"
+              className="absolute top-2 right-2 z-10 h-8 w-8 bg-background/80 backdrop-blur-sm"
+              onClick={onToggleFavorite}
+              data-testid={`button-favorite-${specimen.nid}`}
+            >
+              <Heart
+                size={16}
+                className={isFavorite ? "fill-primary text-primary" : "text-muted-foreground"}
+              />
+            </Button>
+          )}
           <img
             src={`https://images.weserv.nl/?url=${encodeURIComponent(specimen.image)}&w=400&h=400&fit=cover&default=1`}
             alt={specimen.title}
