@@ -1,0 +1,328 @@
+import React, { useState, useEffect } from 'react';
+import { Search, X, ChevronRight, MapPin, Gem, Sun, Moon } from 'lucide-react';
+
+// Embedded data - 86 Cornish TVM specimens
+const CORNISH_DATA = {"total":86,"collection":"TVM Cornish Minerals","specimens":[{"nid":22628,"title":"Native Copper & Cuprite","sku":"TVM678126","image":"https://e-rocks.com/sites/erocks/files/item-images/1/2018-10-11/001w01.jpg","minerals":["Copper","Cuprite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":48426,"title":"Native Copper & Cuprite","sku":"TVM570662","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-12-23/001W02_5.jpg","minerals":["Copper","Cuprite"],"locality":"Redruth","locality_full":"Redruth, Cornwall, England, UK"},{"nid":202424,"title":"Siderite On Chalcedony","sku":"TVM605550","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-08-02/003T02.jpg","minerals":["Siderite","Chalcedony"],"locality":"Penlee Quarry","locality_full":"Penlee Quarry, Cornwall, England, UK"},{"nid":484365,"title":"Chalcopyrite","sku":"TVM510694","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2015-11-19/00dopper3T_0.jpg","minerals":["Chalcopyrite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":486494,"title":"Quartz","sku":"TVM511532","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2015-11-26/003W_1.jpg","minerals":["Quartz"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":499815,"title":"Cassiterite","sku":"TVM515917","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-01-03/003T_1.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":581026,"title":"Calcite & Francolite","sku":"TVM520143","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-02-03/001W.jpg","minerals":["Calcite","Francolite"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":594191,"title":"Chalcopyrite Var Blister Copper","sku":"TVM524455","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-03-08/066W04.jpg","minerals":["Chalcopyrite","Blister Copper"],"locality":"Carn Brea Mine, Illogan","locality_full":"Carn Brea Mine, Illogan, Cornwall, England, UK"},{"nid":595082,"title":"Olivenite","sku":"TVM524771","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-03-10/0004BIG.jpg","minerals":["Olivenite"],"locality":"Wheal Gorland, St Day","locality_full":"Wheal Gorland, St Day, Cornwall, England, UK"},{"nid":612470,"title":"Pyromorphite","sku":"TVM530916","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-04-21/0000007T_0.jpg","minerals":["Pyromorphite"],"locality":"Trevinnick Mine, St Kew","locality_full":"Trevinnick Mine, St Kew, Cornwall, England, UK"},{"nid":617348,"title":"Goethite","sku":"TVM532576","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-05-02/000016W01.jpg","minerals":["Goethite"],"locality":"Royal Restormel Mine, Lostwithiel","locality_full":"Royal Restormel Mine, Lostwithiel, Cornwall, England, UK"},{"nid":617755,"title":"Cornwallite","sku":"TVM532738","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-05-03/000000016W02.jpg","minerals":["Cornwallite"],"locality":"Clara Mine, Oberwolfach, Freiburg Region","locality_full":"Clara Mine, Oberwolfach, Freiburg Region, Cornwall, England, UK"},{"nid":623186,"title":"Dufrénite","sku":"TVM534849","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-05-16/0004T_0.jpg","minerals":["Dufrénite"],"locality":"Phoenix United Mine, Minions, Linkinhorne","locality_full":"Phoenix United Mine, Minions, Linkinhorne, Cornwall, England, UK"},{"nid":625274,"title":"Cornwallite & Olivenite With Quartz","sku":"TVM535579","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-05-21/0002T_1.jpg","minerals":["Cornwallite","Olivenite","Quartz"],"locality":"La Garrot Mine, Bas Hérival, Faymnont, Val-d'Ajol, Vosges","locality_full":"La Garrot Mine, Bas Hérival, Faymnont, Val-d'Ajol, Vosges, Cornwall, England, UK"},{"nid":637269,"title":"Cornwallite With Baryte Fluorite & Quartz","sku":"TVM539108","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-06-15/0005T_0.jpg","minerals":["Cornwallite","Baryte","Fluorite","Quartz"],"locality":"Clara Mine, Oberwolfach, Freiburg Region","locality_full":"Clara Mine, Oberwolfach, Freiburg Region, Cornwall, England, UK"},{"nid":649501,"title":"Amethyst","sku":"TVM542820","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-07-12/0003T01_3.jpg","minerals":["Amethyst"],"locality":"Gunheath Pit, St Austell","locality_full":"Gunheath Pit, St Austell, Cornwall, England, UK"},{"nid":661498,"title":"Albite","sku":"TVM546674","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-08-11/001W01_16.jpg","minerals":["Albite"],"locality":"Lanterdan Quarry, Tintagel","locality_full":"Lanterdan Quarry, Tintagel, Cornwall, England, UK"},{"nid":670313,"title":"Quartz Psm Fluorite","sku":"TVM549358","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-09-02/0002T01.jpg","minerals":["Quartz","Fluorite"],"locality":"Arnbruck, Lower Bavaria","locality_full":"Arnbruck, Lower Bavaria, Cornwall, England, UK"},{"nid":707327,"title":"Pyromorphite","sku":"TVM563085","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-09/001W01_1.jpg","minerals":["Pyromorphite"],"locality":"Wheal Pool, Helston","locality_full":"Wheal Pool, Helston, Cornwall, England, UK"},{"nid":714966,"title":"Quartz","sku":"TVM566267","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-11-25/001W01_0.jpg","minerals":["Quartz"],"locality":"Wheal Jane, Kea","locality_full":"Wheal Jane, Kea, Cornwall, England, UK"},{"nid":724052,"title":"Siderite & Quartz","sku":"TVM569228","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2016-12-14/002W04.jpg","minerals":["Siderite","Quartz"],"locality":"Wheal Maudlin, Lanlivery","locality_full":"Wheal Maudlin, Lanlivery, Cornwall, England, UK"},{"nid":732381,"title":"Cassiterite","sku":"TVM571892","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-01-02/003T02.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":743655,"title":"Amethyst","sku":"TVM575908","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-01-24/003T02_3.jpg","minerals":["Amethyst"],"locality":"Gunheath Pit, St Austell","locality_full":"Gunheath Pit, St Austell, Cornwall, England, UK"},{"nid":743706,"title":"Cerussite","sku":"TVM575951","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-01-24/005T_0.jpg","minerals":["Cerussite"],"locality":"Wheal Penrose, Porthleven","locality_full":"Wheal Penrose, Porthleven, Cornwall, England, UK"},{"nid":759405,"title":"Chalcopyrite & Quartz","sku":"TVM580980","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-02-24/001chalcopyrqtz01.jpg","minerals":["Chalcopyrite","Quartz"],"locality":"Greystones Quarry, Lezant","locality_full":"Greystones Quarry, Lezant, Cornwall, England, UK"},{"nid":762140,"title":"Francolite","sku":"TVM581750","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-03-01/001apatite_cornw01.jpg","minerals":["Francolite"],"locality":"Geevor Mine","locality_full":"Geevor Mine, Cornwall, England, UK"},{"nid":762198,"title":"Chalcopyrite Quartz & Sphalerite","sku":"TVM581796","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-03-01/001chalcopyr01.jpg","minerals":["Chalcopyrite","Quartz","Sphalerite"],"locality":"Trevaunance Mine, St Agnes","locality_full":"Trevaunance Mine, St Agnes, Cornwall, England, UK"},{"nid":763094,"title":"Ludlamite","sku":"TVM582101","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-03-03/001ludlam_cornw05.jpg","minerals":["Ludlamite"],"locality":"Wheal Jane, Kea","locality_full":"Wheal Jane, Kea, Cornwall, England, UK"},{"nid":763504,"title":"Chalcedony","sku":"TVM582280","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-03-04/001chalcedony_UK05.jpg","minerals":["Chalcedony"],"locality":"Wheal Alfred, Phillack","locality_full":"Wheal Alfred, Phillack, Cornwall, England, UK"},{"nid":764260,"title":"Chalcosiderite","sku":"TVM582540","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-03-06/001chalcosiderite05.jpg","minerals":["Chalcosiderite"],"locality":"Phoenix United Mine, Minions, Linkinhorne","locality_full":"Phoenix United Mine, Minions, Linkinhorne, Cornwall, England, UK"},{"nid":780535,"title":"Almandine","sku":"TVM588275","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-09/002T02_0.jpg","minerals":["Almandine"],"locality":"Chycornish Carn, Botallack, St Just","locality_full":"Chycornish Carn, Botallack, St Just, Cornwall, England, UK"},{"nid":780540,"title":"Cassiterite","sku":"TVM588276","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-09/005T03.jpg","minerals":["Cassiterite"],"locality":"Camborne","locality_full":"Camborne, Cornwall, England, UK"},{"nid":781046,"title":"Psilomelane","sku":"TVM588336","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-10/001T03.jpg","minerals":["Psilomelane"],"locality":"Royal Restormel Mine, Lostwithiel","locality_full":"Royal Restormel Mine, Lostwithiel, Cornwall, England, UK"},{"nid":781063,"title":"Cassiterite","sku":"TVM588349","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-10/004T.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":784836,"title":"Hemimorphite","sku":"TVM589539","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-04-18/002ace3w03.jpg","minerals":["Hemimorphite"],"locality":"Greystones Quarry, Lezant","locality_full":"Greystones Quarry, Lezant, Cornwall, England, UK"},{"nid":794554,"title":"Quartz","sku":"TVM592926","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-05-08/006w.jpg","minerals":["Quartz"],"locality":"Wheal Jane, Kea","locality_full":"Wheal Jane, Kea, Cornwall, England, UK"},{"nid":815339,"title":"Amethyst","sku":"TVM599750","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-06-25/002T02_0.jpg","minerals":["Amethyst"],"locality":"Dolcoath Mine, Camborne","locality_full":"Dolcoath Mine, Camborne, Cornwall, England, UK"},{"nid":840141,"title":"Albite","sku":"TVM607976","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-08-17/Filename00201_5.jpg","minerals":["Albite"],"locality":"Lanterdan Quarry, Tintagel","locality_full":"Lanterdan Quarry, Tintagel, Cornwall, England, UK"},{"nid":841666,"title":"Rutile","sku":"TVM608542","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-08-21/002T02_1.jpg","minerals":["Rutile"],"locality":"Lanterdan Quarry, Tintagel","locality_full":"Lanterdan Quarry, Tintagel, Cornwall, England, UK"},{"nid":870004,"title":"Cerussite","sku":"TVM618327","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-10-19/002T01_5.jpg","minerals":["Cerussite"],"locality":"Pentire Glaze Mine, St Minver","locality_full":"Pentire Glaze Mine, St Minver, Cornwall, England, UK"},{"nid":874484,"title":"Blister Copper Psm Chalcocite","sku":"TVM619712","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-10-29/001T01.jpg","minerals":["Blister Copper","Chalcocite"],"locality":"Daye Iron Mine, Tieshan, Huangshi Prefectature","locality_full":"Daye Iron Mine, Tieshan, Huangshi Prefectature, Cornwall, England, UK"},{"nid":875318,"title":"Pyromorphite","sku":"TVM619989","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-10-31/003T02.jpg","minerals":["Pyromorphite"],"locality":"Trevinnick Mine, St Kew","locality_full":"Trevinnick Mine, St Kew, Cornwall, England, UK"},{"nid":901285,"title":"Chalcosiderite","sku":"TVM629354","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-12-20/002T02_7.jpg","minerals":["Chalcosiderite"],"locality":"Wheal Phoenix, Linkinhorne","locality_full":"Wheal Phoenix, Linkinhorne, Cornwall, England, UK"},{"nid":905187,"title":"Chalcotrichite","sku":"TVM630459","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2017-12-29/Filename00204_2.jpg","minerals":["Chalcotrichite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":906601,"title":"Scheelite","sku":"TVM630899","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-01-01/002T02_3.jpg","minerals":["Scheelite"],"locality":"Levant Mine, Pendeen","locality_full":"Levant Mine, Pendeen, Cornwall, England, UK"},{"nid":909458,"title":"Rutile","sku":"TVM631984","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-01-07/002T02_0.jpg","minerals":["Rutile"],"locality":"Trebarwith Strand","locality_full":"Trebarwith Strand, Cornwall, England, UK"},{"nid":909957,"title":"Blister Copper Psm Chalcocite","sku":"TVM632176","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-01-08/002T04_1.jpg","minerals":["Blister Copper","Chalcocite"],"locality":"Daye Iron Mine, Tieshan, Huangshi Prefectature","locality_full":"Daye Iron Mine, Tieshan, Huangshi Prefectature, Cornwall, England, UK"},{"nid":970072,"title":"Pyromorphite","sku":"TVM652024","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-05-02/001aw01_clipped_rev_1_0.jpeg","minerals":["Pyromorphite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1009302,"title":"Amethyst","sku":"TVM665298","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-07-26/000001T03.jpg","minerals":["Amethyst"],"locality":"Gunheath Pit, St Austell","locality_full":"Gunheath Pit, St Austell, Cornwall, England, UK"},{"nid":1009695,"title":"Calcite","sku":"TVM665433","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-07-27/00000101_2.jpg","minerals":["Calcite"],"locality":"West Of England Quarry, Lizard Peninsula","locality_full":"West Of England Quarry, Lizard Peninsula, Cornwall, England, UK"},{"nid":1019874,"title":"Aragonite","sku":"TVM668859","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-08-19/002T03_1.jpg","minerals":["Aragonite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1069914,"title":"Cuprite","sku":"TVM687418","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-12-03/004T02.jpg","minerals":["Cuprite"],"locality":"Poldory Mine, St Day, Gwennap","locality_full":"Poldory Mine, St Day, Gwennap, Cornwall, England, UK"},{"nid":1074356,"title":"Cassiterite","sku":"TVM688930","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2018-12-13/00000104_2.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1090350,"title":"Sphalerite Fluorite & Quartz","sku":"TVM693366","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-01-10/001w02_2.jpg","minerals":["Sphalerite","Fluorite","Quartz"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1118627,"title":"Native Copper","sku":"TVM704738","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-02-21/001w01_3.jpg","minerals":["Copper"],"locality":"Dolcoath Mine, Camborne","locality_full":"Dolcoath Mine, Camborne, Cornwall, England, UK"},{"nid":1136934,"title":"Hematite On Amethyst","sku":"TVM711830","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-03-28/001T02_0.jpg","minerals":["Hematite","Amethyst"],"locality":"Shallow Water Mine, Blisland, Bodmin Moor","locality_full":"Shallow Water Mine, Blisland, Bodmin Moor, Cornwall, England, UK"},{"nid":1137002,"title":"Cuprite Psm Native Copper","sku":"TVM711898","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-03-29/00000300102.jpg","minerals":["Cuprite","Copper"],"locality":"Tresavean Mine, Redruth","locality_full":"Tresavean Mine, Redruth, Cornwall, England, UK"},{"nid":1156626,"title":"Millerite","sku":"TVM718590","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-05-09/0100103_17.jpg","minerals":["Millerite"],"locality":"Greystones Quarry, Lezant","locality_full":"Greystones Quarry, Lezant, Cornwall, England, UK"},{"nid":1171012,"title":"Olivenite","sku":"TVM723688","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-06-14/001wide04_15.jpg","minerals":["Olivenite"],"locality":"Wheal Gorland, St Day","locality_full":"Wheal Gorland, St Day, Cornwall, England, UK"},{"nid":1199035,"title":"Becquerelite","sku":"TVM733262","image":"https://e-rocks.com/sites/erocks/files/item-images/1/2019-08-16/001wide04_8.jpg","minerals":["Becquerelite"],"locality":"South Crofty Mine, Pool, Carn Brea","locality_full":"South Crofty Mine, Pool, Carn Brea, Cornwall, England, UK"},{"nid":1204317,"title":"Blister Copper With Bornite","sku":"TVM735119","image":"https://e-rocks.com/sites/erocks/files/item-images/1/2019-08-28/001wide01_34.jpg","minerals":["Blister Copper","Bornite"],"locality":"Daye Iron Mine, Tieshan, Huangshi Prefectature","locality_full":"Daye Iron Mine, Tieshan, Huangshi Prefectature, Cornwall, England, UK"},{"nid":1235328,"title":"Cornwallite","sku":"TVM746813","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-10-31/002T02.jpg","minerals":["Cornwallite"],"locality":"Potts Gill, Caldbeck","locality_full":"Potts Gill, Caldbeck, Cornwall, England, UK"},{"nid":1252943,"title":"Olivenite","sku":"TVM753281","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-12-06/001wide05_6.jpg","minerals":["Olivenite"],"locality":"Wheal Unity, Gwennap","locality_full":"Wheal Unity, Gwennap, Cornwall, England, UK"},{"nid":1255942,"title":"Cassiterite","sku":"TVM754461","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-12-11/002T_0.jpg","minerals":["Cassiterite"],"locality":"Wheal Pendarves, Troon","locality_full":"Wheal Pendarves, Troon, Cornwall, England, UK"},{"nid":1258643,"title":"Bournonite & Quartz Psm Baryte","sku":"TVM755579","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-12-16/001w04_2.jpg","minerals":["Bournonite","Quartz","Baryte"],"locality":"Herodsfoot Mine, Lanreath","locality_full":"Herodsfoot Mine, Lanreath, Cornwall, England, UK"},{"nid":1259527,"title":"Chalcosiderite","sku":"TVM755808","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2019-12-18/001chalcosiderite04.jpg","minerals":["Chalcosiderite"],"locality":"Phoenix United Mine, Minions, Linkinhorne","locality_full":"Phoenix United Mine, Minions, Linkinhorne, Cornwall, England, UK"},{"nid":1268534,"title":"Quartz With Hematite","sku":"TVM758558","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-01-07/002T01.jpg","minerals":["Quartz","Hematite"],"locality":"Wheal Prosper, Trevarthian Downs, Marazion","locality_full":"Wheal Prosper, Trevarthian Downs, Marazion, Cornwall, England, UK"},{"nid":1322675,"title":"Quartz Psm Fluorite","sku":"TVM777952","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-05-01/00001wide04.jpg","minerals":["Quartz","Fluorite"],"locality":"Wheal Mary Ann, Menheniot","locality_full":"Wheal Mary Ann, Menheniot, Cornwall, England, UK"},{"nid":1331477,"title":"Topaz","sku":"TVM781106","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-05-18/004T.jpg","minerals":["Topaz"],"locality":"Cligga Head, Perranporth","locality_full":"Cligga Head, Perranporth, Cornwall, England, UK"},{"nid":1332756,"title":"Cornwallite & Olivenite","sku":"TVM781488","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-05-21/002T03_0.jpg","minerals":["Cornwallite","Olivenite"],"locality":"Wheal Gorland, St Day","locality_full":"Wheal Gorland, St Day, Cornwall, England, UK"},{"nid":1332757,"title":"Cassiterite & Muscovite","sku":"TVM781489","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-05-21/002T02.jpg","minerals":["Cassiterite","Muscovite"],"locality":"St Agnes","locality_full":"St Agnes, Cornwall, England, UK"},{"nid":1352248,"title":"Olivenite","sku":"TVM788292","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-06-30/001w01_3.jpg","minerals":["Olivenite"],"locality":"Wheal Gorland, St Day","locality_full":"Wheal Gorland, St Day, Cornwall, England, UK"},{"nid":1354068,"title":"Liskeardite","sku":"TVM788780","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-07-03/002T01_3.jpg","minerals":["Liskeardite"],"locality":"Penberthy Croft Mine, St Hilary","locality_full":"Penberthy Croft Mine, St Hilary, Cornwall, England, UK"},{"nid":1408077,"title":"Quartz","sku":"TVM807066","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-10-28/001T01_0.jpg","minerals":["Quartz"],"locality":"Lanterdan Quarry, Tintagel","locality_full":"Lanterdan Quarry, Tintagel, Cornwall, England, UK"},{"nid":1429600,"title":"Native Copper","sku":"TVM815038","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-12-04/001w03_0.jpg","minerals":["Copper"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1432013,"title":"Cornwallite & Bayldonite","sku":"TVM815849","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-12-14/001w02.jpg","minerals":["Cornwallite","Bayldonite"],"locality":"Penberthy Croft Mine, St Hilary","locality_full":"Penberthy Croft Mine, St Hilary, Cornwall, England, UK"},{"nid":1432017,"title":"Pigotite","sku":"TVM815853","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2020-12-11/001w01_3.jpg","minerals":["Pigotite"],"locality":"Cripp's Cove, St Levan","locality_full":"Cripp's Cove, St Levan, Cornwall, England, UK"},{"nid":1702307,"title":"Galena & Sphalerite","sku":"TVM908995","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-05-04/01w01.jpg","minerals":["Galena","Sphalerite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1788715,"title":"Daphnite","sku":"TVM939230","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-11-02/C18C6714-49EE-4D5F-B28F-66CC532425D6.jpg","minerals":["Daphnite"],"locality":"South Caradon Mine, St Cleer","locality_full":"South Caradon Mine, St Cleer, Cornwall, England, UK"},{"nid":1810073,"title":"Chalcophyllite","sku":"TVM947112","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-12/7D40552F-A014-4F63-9488-A86380327904.jpg","minerals":["Chalcophyllite"],"locality":"Wheal Gorland, St Day","locality_full":"Wheal Gorland, St Day, Cornwall, England, UK"},{"nid":1810627,"title":"Cuprite & Native Copper","sku":"TVM947303","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-13/01T.jpg","minerals":["Cuprite","Copper"],"locality":"Wheal Gorland, St Day","locality_full":"Wheal Gorland, St Day, Cornwall, England, UK"},{"nid":1810630,"title":"Cassiterite","sku":"TVM947305","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-13/02T.jpg","minerals":["Cassiterite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1812359,"title":"Native Copper & Cuprite","sku":"TVM947864","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-16/C9F76E96-834E-4653-9C21-7F8F71F038D5.jpg","minerals":["Copper","Cuprite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"},{"nid":1812576,"title":"Jamesonite","sku":"TVM948081","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2022-12-16/6DEF2074-2226-4B28-96E6-1C5A962B3574_0.jpg","minerals":["Jamesonite"],"locality":"Wheal Boys, Port Isaac,  St Endellion","locality_full":"Wheal Boys, Port Isaac,  St Endellion, Cornwall, England, UK"},{"nid":1821296,"title":"Turquoise","sku":"TVM950812","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2023-01-04/5FD60D54-5F89-465E-8E3E-028362388CB6.jpg","minerals":["Turquoise"],"locality":"Gunheath Pit, St Austell","locality_full":"Gunheath Pit, St Austell, Cornwall, England, UK"},{"nid":1829629,"title":"Chalcopyrite & Quartz With Fluorite","sku":"TVM956018","image":"https://e-rocks.com/sites/erocks/files/item-images/756/2023-01-13/7A3FD4E6-0EB8-4D5C-82E4-01DEA8872B48.jpg","minerals":["Chalcopyrite","Quartz","Fluorite"],"locality":"Cornwall","locality_full":"Cornwall, England, UK"}]};
+
+export default function CornishMineralViewer() {
+  const [specimens, setSpecimens] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [searchTerm, setSearchTerm] = useState('');
+  const [selectedMineralFilter, setSelectedMineralFilter] = useState('');
+  const [selectedSpecimen, setSelectedSpecimen] = useState(null);
+  const [allMinerals, setAllMinerals] = useState([]);
+  const [darkMode, setDarkMode] = useState(false);
+
+  useEffect(() => {
+    setSpecimens(CORNISH_DATA.specimens);
+    
+    const minerals = new Set();
+    CORNISH_DATA.specimens.forEach(spec => {
+      spec.minerals.forEach(m => minerals.add(m));
+    });
+    setAllMinerals(Array.from(minerals).sort());
+    
+    setLoading(false);
+  }, []);
+
+  const filteredSpecimens = specimens.filter(spec => {
+    const matchesSearch = searchTerm === '' || 
+      spec.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      spec.sku.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      spec.locality.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      spec.locality_full.toLowerCase().includes(searchTerm.toLowerCase()) ||
+      spec.minerals.some(m => m.toLowerCase().includes(searchTerm.toLowerCase()));
+    
+    const matchesMineral = selectedMineralFilter === '' || 
+      spec.minerals.includes(selectedMineralFilter);
+    
+    return matchesSearch && matchesMineral;
+  });
+
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-gradient-to-br from-gray-50 via-gray-100 to-gray-50 flex items-center justify-center">
+        <div className="text-center">
+          <div className="text-gray-800 text-xl mb-2">e-rocks</div>
+          <div className="text-gray-500">Loading TVM Cornish Minerals Demo...</div>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <>
+      <style>{`
+        @property --alpha {
+          syntax: '<angle>';
+          initial-value: 0deg;
+          inherits: false;
+        }
+        
+        .specimen-card {
+          position: relative;
+          z-index: 0;
+        }
+        
+        .specimen-card::before,
+        .specimen-card::after {
+          position: absolute;
+          inset: 0;
+          border-radius: 0.5rem;
+          background: conic-gradient(
+            from var(--alpha),
+            #8B0000,
+            #A52A2A,
+            #B22222,
+            #CD5C5C,
+            #DC143C,
+            #E9967A,
+            #F08080,
+            #FA8072,
+            #C0C0C0,
+            #D3D3D3,
+            #DCDCDC,
+            #A9A9A9,
+            #808080,
+            #696969,
+            #778899,
+            #708090,
+            #2F4F4F,
+            #696969,
+            #8B0000
+          );
+          pointer-events: none;
+          animation: rotate-gradient 8s linear infinite;
+          content: '';
+          z-index: -1;
+        }
+        
+        .specimen-card::after {
+          filter: blur(1.5em);
+          opacity: 0.6;
+        }
+        
+        @keyframes rotate-gradient {
+          to {
+            --alpha: 360deg;
+          }
+        }
+      `}</style>
+      
+      {/* Red stripe at very top */}
+      <div className="h-1 bg-red-600 w-full fixed top-0 z-50"></div>
+      
+      <div className={`min-h-screen transition-colors duration-300 ${darkMode ? 'bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900' : 'bg-gradient-to-br from-gray-50 via-gray-100 to-gray-50'}`}>
+        <header className={`sticky top-1 z-10 shadow-sm transition-colors duration-300 ${darkMode ? 'bg-gray-800' : 'bg-white'}`}>
+          {/* Full width red strip with logo and toggle */}
+          <div className="bg-red-600 px-4 py-3">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-3">
+                <h1 className="text-2xl font-bold text-white">
+                  e-rocks
+                </h1>
+                <span className="text-red-200">|</span>
+                <span className="text-lg text-white">TVM Cornish Minerals Demo</span>
+              </div>
+              <button
+                onClick={() => setDarkMode(!darkMode)}
+                className="p-2 rounded-lg transition-all bg-red-700 hover:bg-red-800 text-white"
+                title={darkMode ? 'Switch to day mode' : 'Switch to night mode'}
+              >
+                {darkMode ? <Sun size={20} /> : <Moon size={20} />}
+              </button>
+            </div>
+          </div>
+          
+          {/* Subtitle below red strip */}
+          <div className="px-4 pt-3 pb-2">
+            <p className={`text-sm ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>{specimens.length} specimens from Cornwall, England</p>
+          </div>
+
+        <div className="px-4 pb-4">
+          <div className="relative">
+            <Search className={`absolute left-3 top-1/2 transform -translate-y-1/2 ${darkMode ? 'text-gray-500' : 'text-gray-400'}`} size={20} />
+            <input
+              type="text"
+              placeholder="Search minerals, localities, SKU..."
+              value={searchTerm}
+              onChange={(e) => setSearchTerm(e.target.value)}
+              className={`w-full pl-10 pr-10 py-3 border rounded-lg placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors ${darkMode ? 'bg-gray-700 border-gray-600 text-white' : 'bg-gray-50 border-gray-300 text-gray-800'}`}
+            />
+            {searchTerm && (
+              <button
+                onClick={() => setSearchTerm('')}
+                className={`absolute right-3 top-1/2 transform -translate-y-1/2 hover:text-red-600 transition-colors ${darkMode ? 'text-gray-500' : 'text-gray-400'}`}
+              >
+                <X size={20} />
+              </button>
+            )}
+          </div>
+        </div>
+
+        <div className="px-4 pb-4">
+          <select
+            value={selectedMineralFilter}
+            onChange={(e) => setSelectedMineralFilter(e.target.value)}
+            className={`w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-red-600 focus:border-red-600 transition-colors ${darkMode ? 'bg-gray-700 border-gray-600 text-white' : 'bg-gray-50 border-gray-300 text-gray-800'}`}
+          >
+            <option value="">All Minerals ({specimens.length})</option>
+            {allMinerals.map(mineral => (
+              <option key={mineral} value={mineral}>
+                {mineral} ({specimens.filter(s => s.minerals.includes(mineral)).length})
+              </option>
+            ))}
+          </select>
+        </div>
+      </header>
+
+      <div className={`px-4 py-2 text-sm ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
+        {filteredSpecimens.length} {filteredSpecimens.length === 1 ? 'specimen' : 'specimens'} found
+      </div>
+
+      <div className="grid grid-cols-2 gap-3 p-4">
+        {filteredSpecimens.map(specimen => (
+          <div
+            key={specimen.nid}
+            onClick={() => setSelectedSpecimen(specimen)}
+            className="specimen-card rounded-lg overflow-hidden cursor-pointer p-1"
+          >
+            <div className={`rounded-lg overflow-hidden h-full transition-all ${darkMode ? 'bg-gray-800' : 'bg-white'}`}>
+              <div className={`aspect-square relative overflow-hidden ${darkMode ? 'bg-gray-900' : 'bg-gray-100'}`}>
+                <img
+                  src={`https://images.weserv.nl/?url=${encodeURIComponent(specimen.image)}&w=400&h=400&fit=cover&default=1`}
+                  alt={specimen.title}
+                  loading="lazy"
+                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
+                  onLoad={(e) => {
+                    e.target.style.opacity = '1';
+                  }}
+                  onError={(e) => {
+                    e.target.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="200" height="200"%3E%3Crect fill="%23e5e7eb" width="200" height="200"/%3E%3Ctext fill="%236b7280" x="50%25" y="50%25" text-anchor="middle" dy=".3em"%3ENo Image%3C/text%3E%3C/svg%3E';
+                  }}
+                  style={{ opacity: 0.8, transition: 'opacity 0.3s' }}
+                />
+              </div>
+              <div className="p-3">
+                <h3 className={`font-semibold text-sm mb-1 line-clamp-2 ${darkMode ? 'text-white' : 'text-gray-800'}`}>
+                  {specimen.title}
+                </h3>
+                <div className={`flex items-center gap-1 text-xs mb-2 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
+                  <MapPin size={12} />
+                  <span className="line-clamp-1">{specimen.locality_full}</span>
+                </div>
+                <div className="flex flex-wrap gap-1">
+                  {specimen.minerals.map(mineral => (
+                    <span
+                      key={mineral}
+                      className={`inline-block px-2 py-0.5 rounded text-xs border ${darkMode ? 'bg-red-900/30 text-red-300 border-red-700' : 'bg-red-50 text-red-700 border-red-200'}`}
+                    >
+                      {mineral}
+                    </span>
+                  ))}
+                </div>
+                <div className={`mt-2 text-xs font-mono ${darkMode ? 'text-gray-500' : 'text-gray-400'}`}>
+                  {specimen.sku}
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {selectedSpecimen && (
+        <div className="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 overflow-y-auto">
+          <div className="min-h-screen p-4 flex items-start justify-center">
+            <div className={`rounded-lg max-w-2xl w-full my-8 border-t-4 border-red-600 shadow-2xl ${darkMode ? 'bg-gray-800' : 'bg-white'}`}>
+              <div className={`sticky top-0 p-4 border-b flex justify-between items-center z-10 ${darkMode ? 'bg-gray-800 border-gray-700' : 'bg-white border-gray-200'}`}>
+                <h2 className={`text-xl font-bold pr-4 ${darkMode ? 'text-white' : 'text-gray-800'}`}>{selectedSpecimen.title}</h2>
+                <button
+                  onClick={() => setSelectedSpecimen(null)}
+                  className={`p-2 rounded-lg transition-colors flex-shrink-0 ${darkMode ? 'hover:bg-gray-700 text-gray-400' : 'hover:bg-gray-100 text-gray-600'}`}
+                >
+                  <X size={24} />
+                </button>
+              </div>
+
+              <div className={`aspect-video relative overflow-hidden ${darkMode ? 'bg-gray-900' : 'bg-gray-100'}`}>
+                <img
+                  src={`https://images.weserv.nl/?url=${encodeURIComponent(selectedSpecimen.image)}&w=800&h=600&fit=inside&default=1`}
+                  alt={selectedSpecimen.title}
+                  className="w-full h-full object-contain"
+                  onError={(e) => {
+                    e.target.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="800" height="600"%3E%3Crect fill="%23e5e7eb" width="800" height="600"/%3E%3Ctext x="50%25" y="50%25" text-anchor="middle" fill="%236b7280" dy=".3em" font-size="24"%3ENo Image Available%3C/text%3E%3C/svg%3E';
+                  }}
+                />
+              </div>
+
+              <div className="p-6 space-y-4">
+                <div>
+                  <h3 className={`text-sm mb-2 flex items-center gap-2 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
+                    <MapPin size={16} />
+                    Locality
+                  </h3>
+                  <p className={`text-lg ${darkMode ? 'text-white' : 'text-gray-800'}`}>{selectedSpecimen.locality_full}</p>
+                </div>
+
+                <div>
+                  <h3 className={`text-sm mb-2 flex items-center gap-2 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>
+                    <Gem size={16} />
+                    Minerals Present
+                  </h3>
+                  <div className="flex flex-wrap gap-2">
+                    {selectedSpecimen.minerals.map(mineral => (
+                      <span
+                        key={mineral}
+                        className={`inline-block px-3 py-1.5 rounded-lg text-sm font-medium border ${darkMode ? 'bg-red-900/30 text-red-300 border-red-700' : 'bg-red-50 text-red-700 border-red-200'}`}
+                      >
+                        {mineral}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div>
+                  <h3 className={`text-sm mb-2 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>SKU</h3>
+                  <p className={`font-mono ${darkMode ? 'text-white' : 'text-gray-800'}`}>{selectedSpecimen.sku}</p>
+                </div>
+
+                <div>
+                  <h3 className={`text-sm mb-2 ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>Specimen ID</h3>
+                  <p className={`text-sm ${darkMode ? 'text-gray-500' : 'text-gray-400'}`}>Node ID: {selectedSpecimen.nid}</p>
+                </div>
+
+                <div className="pt-4">
+                  <a
+                    href={`https://e-rocks.com/node/${selectedSpecimen.nid}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-6 py-3 bg-red-600 hover:bg-red-700 text-white rounded-lg transition-colors"
+                  >
+                    View on e-rocks.com
+                    <ChevronRight size={20} />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {filteredSpecimens.length === 0 && (
+        <div className="text-center py-12 px-4">
+          <p className={`text-lg ${darkMode ? 'text-gray-400' : 'text-gray-500'}`}>No specimens found matching your search</p>
+          <button
+            onClick={() => {
+              setSearchTerm('');
+              setSelectedMineralFilter('');
+            }}
+            className="mt-4 px-6 py-2 bg-red-600 hover:bg-red-700 text-white rounded-lg transition-colors"
+          >
+            Clear Filters
+          </button>
+        </div>
+      )}
+    </div>
+    </>
+  );
+}
