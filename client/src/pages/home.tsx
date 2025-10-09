@@ -73,7 +73,7 @@ export default function Home() {
       </div>
 
       {filteredSpecimens.length > 0 ? (
-        <div className="grid grid-cols-2 gap-3 p-4" data-testid="grid-specimens">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 p-4" data-testid="grid-specimens">
           {filteredSpecimens.map((specimen) => (
             <SpecimenCard
               key={specimen.nid}
