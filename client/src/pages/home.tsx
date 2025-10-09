@@ -256,7 +256,7 @@ export default function Home() {
       )}
 
       {filteredAndSortedSpecimens.length > 0 ? (
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 p-4" data-testid="grid-specimens">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 p-4" data-testid="grid-specimens">
           {filteredAndSortedSpecimens.map((specimen) => {
             const isSelected = selectedForComparison.has(specimen.nid);
             return (
