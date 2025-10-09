@@ -77,7 +77,7 @@ export function SpecimenCard({ specimen, onClick, isFavorite, onToggleFavorite, 
                 }}
                 data-testid={`badge-mineral-${mineral.toLowerCase().replace(/\s+/g, '-')}`}
               >
-                #{mineral}
+                {mineral}
               </Badge>
             ))}
           </div>
