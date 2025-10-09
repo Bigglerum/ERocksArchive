@@ -23,7 +23,7 @@ export function SpecimenCard({ specimen, onClick, isFavorite, onToggleFavorite }
             <Button
               size="icon"
               variant="ghost"
-              className="absolute top-3 right-3 z-10 h-8 w-8 bg-white/20 dark:bg-black/20 backdrop-blur-md hover:bg-white/30 dark:hover:bg-black/30"
+              className="absolute top-3 left-3 z-10 h-8 w-8 bg-white/20 dark:bg-black/20 backdrop-blur-md hover:bg-white/30 dark:hover:bg-black/30"
               onClick={onToggleFavorite}
               data-testid={`button-favorite-${specimen.nid}`}
             >
