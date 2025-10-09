@@ -21,17 +21,23 @@ export function SpecimenModal({ specimen, onClose }: SpecimenModalProps) {
     return () => document.removeEventListener("keydown", handleEscape);
   }, [onClose]);
 
+  const handleBackdropClick = (e: React.MouseEvent) => {
+    if (e.target === e.currentTarget) {
+      onClose();
+    }
+  };
+
   return (
     <div
       className="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 overflow-y-auto"
-      onClick={onClose}
+      onClick={handleBackdropClick}
       data-testid="modal-specimen-detail"
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-title"
     >
-      <div className="min-h-screen p-4 flex items-start justify-center" onClick={(e) => e.stopPropagation()}>
-        <div className="rounded-lg max-w-2xl w-full my-8 border-t-4 border-primary shadow-2xl bg-card">
+      <div className="min-h-screen p-4 flex items-start justify-center" onClick={handleBackdropClick}>
+        <div className="rounded-lg max-w-2xl w-full my-8 border-t-4 border-primary shadow-2xl bg-card" onClick={(e) => e.stopPropagation()}>
           <div className="sticky top-0 p-4 border-b border-border flex justify-between items-center z-10 bg-card">
             <h2 id="modal-title" className="text-xl font-bold pr-4 text-card-foreground" data-testid="text-modal-title">
               {specimen.title}
