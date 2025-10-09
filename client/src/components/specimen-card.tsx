@@ -19,7 +19,7 @@ export function SpecimenCard({ specimen, onClick, isFavorite, onToggleFavorite, 
       data-testid={`card-specimen-${specimen.nid}`}
     >
       <div className="rounded-md overflow-visible h-full transition-all bg-card hover-elevate active-elevate-2">
-        <div className="aspect-square relative overflow-hidden bg-muted">
+        <div className="aspect-square relative overflow-hidden bg-muted rounded-t-md">
           {onToggleFavorite && (
             <Button
               size="icon"
