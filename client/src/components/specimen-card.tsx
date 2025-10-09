@@ -56,8 +56,7 @@ export function SpecimenCard({ specimen, onClick, isFavorite, onToggleFavorite }
           >
             {specimen.title}
           </h3>
-          <div className="flex items-center gap-1 text-xs mb-2 text-muted-foreground">
-            <MapPin size={12} />
+          <div className="text-xs mb-2 text-muted-foreground">
             <span className="line-clamp-1" data-testid={`text-locality-${specimen.nid}`}>
               {specimen.locality_full}
             </span>
